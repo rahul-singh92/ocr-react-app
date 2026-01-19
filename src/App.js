@@ -60,7 +60,29 @@ function App()
     };
   };
   
-    const stats = text_char(text);
+  const stats = text_char(text);
+
+  const downloadDoc = () => {
+  if (!text) return;
+
+  const blob = new Blob(
+    [
+      `<html>
+        <head><meta charset="utf-8"></head>
+        <body><pre>${text}</pre></body>
+      </html>`
+    ],
+    { type: "application/msword" }
+  );
+
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "Extracted_Text.doc";
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+  };
 
   return(
     <div className="container">
@@ -68,8 +90,10 @@ function App()
 
       <input type="file" accept="image/*" onChange={Image_Upload} />
       <button onClick={text_from_image}>Extract Text</button>
-
       {loading && <p>Proccessing Image...</p>}
+      <div style={{ marginTop: "10px" }}>
+        <button onClick={downloadDoc}>Download DOC</button>
+      </div>
 
       {text && 
       <>
