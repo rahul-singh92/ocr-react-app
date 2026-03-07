@@ -3,25 +3,36 @@ import Tesseract from "tesseract.js";
 import './index.css';
 
 function App() {
-  const [image, setImage] = useState(null);
+  const [image, setImage] = useState([]);
   const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
 
   const Image_Upload = (e) => {
-    setImage(e.target.files[0]);
+    setImage([...e.target.files]);
   };
 
-  const text_from_image = () => {
-    if (!image) return;
+  const text_from_image = async () => {
+    if (image.length === 0) return;
 
     setLoading(true);
 
-    Tesseract.recognize(image, "eng+hin")
-      .then((result) => {
-        const extracedText = result.data.text;
-        setText(extracedText);
-        setLoading(false);
-      });
+    let combinedText = "";
+
+    for (let img of image)
+    {
+      const result = await Tesseract.recognize(img, "eng+hin");
+      combinedText += result.data.text + "\n\n";
+    }
+
+    setText(combinedText);
+    setLoading(false);
+
+    // Tesseract.recognize(image, "eng+hin")
+    //   .then((result) => {
+    //     const extracedText = result.data.text;
+    //     setText(extracedText);
+    //     setLoading(false);
+    //   });
   };
 
   const text_char = (text) => {
@@ -84,7 +95,7 @@ function App() {
     <div className="container">
       <h1>OCR Image to Text</h1>
 
-      <input type="file" accept="image/*" onChange={Image_Upload} />
+      <input type="file" accept="image/*" multiple onChange={Image_Upload} />
       <button onClick={text_from_image}>Extract Text</button>
       {loading && <p>Proccessing Image...</p>}
       <div style={{ marginTop: "10px" }}>
