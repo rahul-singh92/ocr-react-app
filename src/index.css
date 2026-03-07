@@ -25,3 +25,16 @@ textarea {
   height: 200px;
   margin-top: 10px;
 }
+
+.textBox {
+  border: 1px solid #ccc;
+  padding: 10px;
+  min-height: 150px;
+  white-space: pre-wrap;
+}
+
+.wrong {
+  text-decoration: underline;
+  text-decoration-color: red;
+  text-decoration-thickness: 2px;
+}
