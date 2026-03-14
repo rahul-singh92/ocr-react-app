@@ -9,6 +9,7 @@ function App() {
   const [dictionary, setDictionary] = useState(new Set());
   const [algorithm, setAlgorithm] = useState("hamming");
   const [highlightedText, setHighlightedText] = useState("");
+  const [spellResults, setSpellResults] = useState([]);
 
   const Image_Upload = (e) => {
     setImage([...e.target.files]);
@@ -152,18 +153,9 @@ function App() {
       combinedText += result.data.text + "\n\n";
     }
 
-    const correctedText = processSpellCheck(combinedText);
-
-    setHighlightedText(correctedText);
     setText(combinedText);
+    setHighlightedText("");
     setLoading(false);
-
-    // Tesseract.recognize(image, "eng+hin")
-    //   .then((result) => {
-    //     const extracedText = result.data.text;
-    //     setText(extracedText);
-    //     setLoading(false);
-    //   });
   };
 
   const text_char = (text) => {
@@ -198,18 +190,43 @@ function App() {
     };
   };
 
+  const segmentWord = (word) => {
+
+    for (let i = word.length - 1; i > 0; i--) {
+
+      const prefix = word.slice(0, i);
+      const suffix = word.slice(i);
+
+      if (dictionary.has(prefix)) {
+        return {
+          prefix,
+          suffix
+        };
+      }
+
+    }
+
+    return null;
+  };
+
   const processSpellCheck = (inputText) => {
+
     if (!inputText) return "";
 
     const words = inputText.split(/(\s+)/);
+
+    let results = [];
 
     const checked = words.map(word => {
 
       if (/^\s+$/.test(word)) return word;
 
       const cleanWord = word.replace(/[^\p{L}]/gu, "").toLowerCase();
+      if (!cleanWord) return word;
 
-      if (dictionary.has(cleanWord)) return `<span>${word}</span>`;
+      if (dictionary.has(cleanWord)) {
+        return `<span>${word}</span>`;
+      }
 
       let bestMatch = "";
       let bestScore = Infinity;
@@ -232,8 +249,7 @@ function App() {
         else if (algorithm === "jaro")
           score = jaroDistance(cleanWord, dictWord);
 
-        else if(algorithm === "all")
-        {
+        else if (algorithm === "all") {
           const h = hammingDistance(cleanWord, dictWord);
           const l = lcsDistance(cleanWord, dictWord);
           const lev = levenshteinDistance(cleanWord, dictWord);
@@ -242,9 +258,6 @@ function App() {
           score = Math.min(h, l, lev, j);
         }
 
-        else
-          score = Infinity;
-
         if (score < bestScore) {
           bestScore = score;
           bestMatch = dictWord;
@@ -252,10 +265,25 @@ function App() {
 
       });
 
+      results.push({
+        wrong: cleanWord,
+        suggestion: bestMatch,
+        score: bestScore
+      });
+
       return `<span class="wrong">${word}</span>`;
     });
-    console.log("Algorithm:", algorithm);
-    return checked.join(" ");
+
+    setSpellResults(results);
+
+    return checked.join("");
+  };
+
+  const checkSpelling = () => {
+    if (!text) return;
+
+    const correctedText = processSpellCheck(text);
+    setHighlightedText(correctedText);
   };
 
   const stats = text_char(text);
@@ -288,6 +316,7 @@ function App() {
 
       <input type="file" accept="image/*" multiple onChange={Image_Upload} />
       <button onClick={text_from_image}>Extract Text</button>
+      <button onClick={checkSpelling}>Check Spelling</button>
       {loading && <p>Proccessing Image...</p>}
       <div style={{ marginTop: "10px" }}>
         <button onClick={downloadDoc}>Download DOC</button>
@@ -307,10 +336,13 @@ function App() {
       {text &&
         <>
           <h2>Extracted Text</h2>
-          <div
-            className="textBox"
-            dangerouslySetInnerHTML={{ __html: highlightedText }}
-          />
+          <div className="textBox">
+            {highlightedText ? (
+              <div dangerouslySetInnerHTML={{ __html: highlightedText }} />
+            ) : (
+              <pre>{text}</pre>
+            )}
+          </div>
 
           <h2>Text Analysis</h2>
           <ul>
@@ -321,6 +353,31 @@ function App() {
           </ul>
         </>
       }
+      {spellResults.length > 0 && (
+        <>
+          <h2>Spell Check Results</h2>
+
+          <table border="1" cellPadding="5">
+            <thead>
+              <tr>
+                <th>Wrong Word</th>
+                <th>Best Match</th>
+                <th>Distance Score</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              {spellResults.map((item, index) => (
+                <tr key={index}>
+                  <td>{item.wrong}</td>
+                  <td>{item.suggestion}</td>
+                  <td>{item.score}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      )}
     </div>
   )
 }
