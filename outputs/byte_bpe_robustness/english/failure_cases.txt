@@ -1,0 +1,300 @@
+[spelling@5%] cocain → dcocain
+  Clean: c | oc | a | in</w>
+  Noisy: d | c | oc | a | in</w>
+[spelling@5%] overillustratively → overillustrtaively
+  Clean: over | ill | ust | ra | tiv | ely</w>
+  Noisy: over | ill | ust | r | ta | iv | ely</w>
+[spelling@5%] postprophetic → postpprophetic
+  Clean: p | ost | pro | ph | etic</w>
+  Noisy: p | ost | p | pro | ph | etic</w>
+[spelling@10%] submergibility → sbmergibility
+  Clean: sub | m | er | g | i | b | ility</w>
+  Noisy: s | b | m | er | g | i | b | ility</w>
+[spelling@10%] Primaveria → rPimaveria
+  Clean: P | ri | m | av | er | ia</w>
+  Noisy: r | P | im | av | er | ia</w>
+[spelling@10%] awols → waols
+  Clean: aw | ol | s</w>
+  Noisy: wa | ol | s</w>
+[spelling@10%] reconditioning → refconditioning
+  Clean: re | con | di | tion | ing</w>
+  Noisy: ref | con | di | tion | ing</w>
+[spelling@10%] Bellerose → CBellerose
+  Clean: B | ell | er | ose</w>
+  Noisy: C | B | ell | er | ose</w>
+[spelling@10%] subpolar → subpollar
+  Clean: sub | pol | ar</w>
+  Noisy: sub | pol | l | ar</w>
+[spelling@10%] unvivid → unvivdi
+  Clean: un | v | iv | id</w>
+  Noisy: un | v | iv | di
+[spelling@10%] ravenousnesses → ravenousnseses
+  Clean: ra | ven | ous | n | esses</w>
+  Noisy: ra | ven | ous | n | s | es | es</w>
+[spelling@10%] Picris → Picri
+  Clean: P | ic | ri | s</w>
+  Noisy: P | ic | ri
+[spelling@15%] speckier → spekcier
+  Clean: sp | ec | k | ier</w>
+  Noisy: sp | e | k | ci | er</w>
+[spelling@15%] Killoran → Killoraan
+  Clean: K | ill | or | an</w>
+  Noisy: K | ill | or | a | an</w>
+[spelling@15%] musicophysical → musicophysicdal
+  Clean: m | us | ic | oph | y | s | ical</w>
+  Noisy: m | us | ic | oph | y | s | ic | d | al</w>
+[spelling@15%] tetchier → techier
+  Clean: t | et | ch | ier</w>
+  Noisy: t | e | ch | ier</w>
+[spelling@15%] resistence → resistenec
+  Clean: res | ist | ence</w>
+  Noisy: res | ist | en | ec
+[ocr@5%] prelecting → pselecting
+  Clean: p | r | el | ect | ing</w>
+  Noisy: ps | el | ect | ing</w>
+[ocr@5%] downfield → downfie1d
+  Clean: d | ow | n | fi | el | d</w>
+  Noisy: d | ow | n | fi | e | 1 | d</w>
+[ocr@5%] resistence → resistenbe
+  Clean: res | ist | ence</w>
+  Noisy: res | ist | en | b | e</w>
+[ocr@10%] unpannel → vnpannel
+  Clean: un | p | an | n | el</w>
+  Noisy: v | n | p | an | n | el</w>
+[ocr@10%] postprophetic → postprophetjc
+  Clean: p | ost | pro | ph | etic</w>
+  Noisy: p | ost | pro | ph | et | j | c
+[ocr@10%] stoolies → sto0lies
+  Clean: st | o | ol | ies</w>
+  Noisy: st | o | 0 | li | es</w>
+[ocr@10%] enthymematic → enthymematid
+  Clean: en | th | ym | em | atic
+  Noisy: en | th | ym | em | ati | d</w>
+[ocr@10%] tetchier → tetcgier
+  Clean: t | et | ch | ier</w>
+  Noisy: t | et | c | g | ier</w>
+[ocr@10%] republicaniser → sepublicaniser
+  Clean: rep | u | bl | ic | an | is | er</w>
+  Noisy: se | p | u | bl | ic | an | is | er</w>
+[ocr@15%] Die → Dic
+  Clean: D | ie</w>
+  Noisy: D | ic</w>
+[ocr@15%] oldness → oldnass
+  Clean: ol | d | ness</w>
+  Noisy: ol | d | n | as | s</w>
+[ocr@15%] belgas → belgos
+  Clean: b | el | g | as</w>
+  Noisy: b | el | g | os</w>
+[ocr@15%] downfield → downfielc
+  Clean: d | ow | n | fi | el | d</w>
+  Noisy: d | ow | n | fi | el | c
+[ocr@15%] resistence → resisteoce
+  Clean: res | ist | ence</w>
+  Noisy: res | ist | e | oc | e</w>
+[transliteration@5%] Die → Dje
+  Clean: D | ie</w>
+  Noisy: D | j | e</w>
+[transliteration@5%] resistence → resissence
+  Clean: res | ist | ence</w>
+  Noisy: res | is | s | ence</w>
+[transliteration@10%] Bellerose → Bellernse
+  Clean: B | ell | er | ose</w>
+  Noisy: B | ell | er | n | s | e</w>
+[transliteration@15%] Peromyscus → Peromzscus
+  Clean: P | er | om | y | sc | us</w>
+  Noisy: P | er | om | z | sc | us</w>
+[transliteration@15%] unpannel → unp`nnel
+  Clean: un | p | an | n | el</w>
+  Noisy: un | p | ` | n | n | el</w>
+[transliteration@15%] purselike → purselikd
+  Clean: p | ur | s | eli | ke</w>
+  Noisy: p | ur | s | eli | k | d</w>
+[spelling@5%] speckier → specier
+  Clean: sp | ec | k | ier</w>
+  Noisy: sp | ec | ier</w>
+[spelling@5%] myopic → mypoic
+  Clean: m | y | op | ic</w>
+  Noisy: m | yp | o | ic</w>
+[spelling@5%] ravenousnesses → ravnousnesses
+  Clean: ra | ven | ous | nesses</w>
+  Noisy: ra | v | n | ous | nesses</w>
+[spelling@10%] Primaveria → Pirmaveria
+  Clean: P | ri | m | av | er | ia</w>
+  Noisy: P | ir | m | av | er | ia</w>
+[spelling@10%] pinakoid → pnakoid
+  Clean: p | in | ak | oid</w>
+  Noisy: p | n | ak | oid</w>
+[spelling@10%] cocain → ccoain
+  Clean: c | oc | a | in</w>
+  Noisy: c | co | a | in</w>
+[spelling@10%] bailiffs → bailiffgs
+  Clean: ba | ili | ff | s</w>
+  Noisy: ba | ili | ff | g | s</w>
+[spelling@10%] campanologist → cdampanologist
+  Clean: cam | pan | ologist</w>
+  Noisy: c | d | am | pan | ologist</w>
+[spelling@10%] resistence → resitence
+  Clean: res | ist | ence</w>
+  Noisy: res | it | ence</w>
+[spelling@10%] republicaniser → republicabniser
+  Clean: rep | u | bl | ic | an | is | er</w>
+  Noisy: rep | u | bl | ic | ab | n | is | er</w>
+[spelling@15%] purselike → puvrselike
+  Clean: p | ur | s | eli | ke</w>
+  Noisy: p | u | v | r | s | eli | ke</w>
+[spelling@15%] Thatcher → UThatcher
+  Clean: T | h | at | ch | er</w>
+  Noisy: U | T | h | at | ch | er</w>
+[spelling@15%] opisthogastric → opisthogaastric
+  Clean: op | is | th | og | ast | ric</w>
+  Noisy: op | is | th | og | a | ast | ric</w>
+[spelling@15%] sheephouse → sheephousse
+  Clean: sh | e | eph | ous | e</w>
+  Noisy: sh | e | eph | ous | s | e</w>
+[spelling@15%] subpolar → subppolar
+  Clean: sub | pol | ar</w>
+  Noisy: sub | p | pol | ar</w>
+[spelling@15%] unvivid → unviivd
+  Clean: un | v | iv | id</w>
+  Noisy: un | v | i | iv | d</w>
+[spelling@15%] tetchier → tettchier
+  Clean: t | et | ch | ier</w>
+  Noisy: t | et | t | ch | ier</w>
+[spelling@15%] Picris → Picrsi
+  Clean: P | ic | ri | s</w>
+  Noisy: P | ic | r | si
+[ocr@5%] cocain → cocaim
+  Clean: c | oc | a | in</w>
+  Noisy: c | oc | a | i | m</w>
+[ocr@10%] Primaveria → Prhmaveria
+  Clean: P | ri | m | av | er | ia</w>
+  Noisy: P | rh | m | av | er | ia</w>
+[ocr@10%] belgas → belgar
+  Clean: b | el | g | as</w>
+  Noisy: b | el | g | ar</w>
+[ocr@10%] unhampering → tnhampering
+  Clean: unh | am | per | ing</w>
+  Noisy: t | n | h | am | per | ing</w>
+[ocr@10%] unmask → tnmask
+  Clean: unm | as | k</w>
+  Noisy: t | n | m | as | k</w>
+[ocr@15%] Peromyscus → Peromyrcus
+  Clean: Per | om | y | sc | us</w>
+  Noisy: Per | om | y | r | cus</w>
+[ocr@15%] paysagist → qaysagist
+  Clean: p | ay | s | ag | ist</w>
+  Noisy: q | ay | s | ag | ist</w>
+[ocr@15%] awakable → axakable
+  Clean: aw | ak | able</w>
+  Noisy: a | x | ak | able</w>
+[ocr@15%] bailiffs → bailifft
+  Clean: ba | ili | ff | s</w>
+  Noisy: ba | ili | ff | t</w>
+[ocr@15%] postprophetic → possprophetic
+  Clean: p | ost | pro | ph | etic</w>
+  Noisy: pos | s | pro | ph | etic</w>
+[ocr@15%] stoolies → rtoolies
+  Clean: st | o | ol | ies</w>
+  Noisy: r | t | o | ol | ies</w>
+[ocr@15%] supercrowned → suqercrowned
+  Clean: super | cro | wn | ed</w>
+  Noisy: su | q | er | cro | wn | ed</w>
+[transliteration@5%] resistence → qesistence
+  Clean: res | ist | ence</w>
+  Noisy: q | es | ist | ence</w>
+[transliteration@10%] scialytic → scialytis
+  Clean: sc | i | al | y | tic</w>
+  Noisy: sc | i | al | y | tis</w>
+[transliteration@10%] purselike → qurselike
+  Clean: p | ur | s | eli | ke</w>
+  Noisy: qu | r | s | eli | ke</w>
+[transliteration@10%] stoolies → stookies
+  Clean: st | o | ol | ies</w>
+  Noisy: st | ook | ies</w>
+[transliteration@10%] tetchier → tetchifr
+  Clean: t | et | ch | ier</w>
+  Noisy: t | et | ch | if | r
+[transliteration@15%] belgas → aelgas
+  Clean: b | el | g | as</w>
+  Noisy: a | el | g | as</w>
+[transliteration@15%] awakable → awaqable
+  Clean: aw | ak | able</w>
+  Noisy: aw | a | q | able</w>
+[transliteration@15%] bailiffs → bailiffsh
+  Clean: ba | ili | ff | s</w>
+  Noisy: ba | ili | ff | s | h</w>
+[transliteration@15%] stoolies → stoolhes
+  Clean: st | o | ol | ies</w>
+  Noisy: st | o | ol | h | es</w>
+[spelling@5%] postprophetic → postpropphetic
+  Clean: p | ost | pro | ph | etic</w>
+  Noisy: p | ost | prop | ph | etic</w>
+[spelling@10%] anarchosyndicalism → anarchoyndicalism
+  Clean: an | arch | os | yn | dic | al | ism</w>
+  Noisy: an | arch | o | yn | dic | al | ism</w>
+[spelling@10%] submergibility → submrgibility
+  Clean: sub | mer | g | i | b | ility</w>
+  Noisy: sub | m | r | g | i | b | ility</w>
+[spelling@10%] pinakoid → pinakopid
+  Clean: pin | ak | oid</w>
+  Noisy: pin | ak | op | id</w>
+[spelling@10%] oldness → oldnes
+  Clean: ol | d | ness</w>
+  Noisy: ol | d | n | es</w>
+[spelling@10%] subpolar → suvbpolar
+  Clean: sub | pol | ar</w>
+  Noisy: su | v | b | pol | ar</w>
+[spelling@10%] enthymematic → enthymnematic
+  Clean: en | th | ym | em | atic</w>
+  Noisy: en | th | ym | n | em | atic</w>
+[spelling@10%] ravenousnesses → ravenousesses
+  Clean: ra | ven | ous | nesses</w>
+  Noisy: ra | ven | ous | esses</w>
+[spelling@15%] anarchosyndicalism → anarchosyndicalsim
+  Clean: an | arch | os | yn | dic | al | ism</w>
+  Noisy: an | arch | os | yn | dic | al | si | m</w>
+[spelling@15%] sheephouse → sheephousse
+  Clean: she | eph | ous | e</w>
+  Noisy: she | eph | ous | s | e</w>
+[spelling@15%] titteringly → tiitteringly
+  Clean: ti | t | ter | ingly</w>
+  Noisy: ti | it | ter | ingly</w>
+[spelling@15%] subpolar → subpqolar
+  Clean: sub | pol | ar</w>
+  Noisy: sub | p | q | ol | ar</w>
+[spelling@15%] stoolies → stooies
+  Clean: sto | ol | ies</w>
+  Noisy: st | oo | ies</w>
+[spelling@15%] temporalist → etmporalist
+  Clean: t | empor | al | ist</w>
+  Noisy: et | m | por | al | ist</w>
+[ocr@10%] scialytic → scialxtic
+  Clean: sc | i | al | y | tic</w>
+  Noisy: sc | i | al | x | tic</w>
+[ocr@10%] purselike → ptrselike
+  Clean: p | ur | s | eli | ke</w>
+  Noisy: pt | r | s | eli | ke</w>
+[ocr@10%] Topliffe → Toplifee
+  Clean: T | op | li | ff | e</w>
+  Noisy: T | op | li | f | e | e</w>
+[ocr@10%] campanologist → campanolofist
+  Clean: cam | pan | ologist</w>
+  Noisy: cam | pan | ol | o | f | ist</w>
+[ocr@10%] ravenousnesses → ravenoutnesses
+  Clean: ra | ven | ous | nesses</w>
+  Noisy: ra | ven | out | nesses</w>
+[ocr@10%] supercrowned → superbrowned
+  Clean: super | cro | wn | ed</w>
+  Noisy: super | bro | wn | ed</w>
+[ocr@15%] unpannel → unpanne1
+  Clean: un | pan | n | el</w>
+  Noisy: un | pan | ne | 1
+[ocr@15%] paysagist → paysahist
+  Clean: p | ay | s | ag | ist</w>
+  Noisy: p | ay | s | ah | ist</w>
+[ocr@15%] speckier → spackier
+  Clean: sp | ec | k | ier</w>
+  Noisy: sp | ack | ier</w>
+[ocr@15%] bailiffs → bajliffs
+  Clean: ba | ili | ff | s</w>
+  Noisy: ba | j | li | ff | s</w>

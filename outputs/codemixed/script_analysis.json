@@ -1,0 +1,23 @@
+[
+  {
+    "vocab_size": 500,
+    "avg_segments_per_text": "2.52",
+    "latin_segments_pct": "60.3",
+    "devanagari_segments_pct": "39.7",
+    "other_segments_pct": "0.0"
+  },
+  {
+    "vocab_size": 1000,
+    "avg_segments_per_text": "2.52",
+    "latin_segments_pct": "60.3",
+    "devanagari_segments_pct": "39.7",
+    "other_segments_pct": "0.0"
+  },
+  {
+    "vocab_size": 2000,
+    "avg_segments_per_text": "2.52",
+    "latin_segments_pct": "60.3",
+    "devanagari_segments_pct": "39.7",
+    "other_segments_pct": "0.0"
+  }
+]

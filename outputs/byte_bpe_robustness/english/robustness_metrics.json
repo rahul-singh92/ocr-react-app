@@ -1,0 +1,363 @@
+[
+  {
+    "lang": "english",
+    "vocab_size": 500,
+    "test_words": 400,
+    "noise_type_results": {
+      "spelling": {
+        "avg_drift": 0.11333333333333333,
+        "avg_length_delta": 1.7412698412698413,
+        "avg_perplexity_delta": 0.11333333333333333,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 1.2333333333333334,
+            "perplexity_delta": 0.06,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.18,
+            "token_length_delta_pct": 1.7523809523809524,
+            "perplexity_delta": 0.18,
+            "oov_count": 1,
+            "new_tokens": [
+              "im"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.1,
+            "token_length_delta_pct": 2.238095238095238,
+            "perplexity_delta": 0.1,
+            "oov_count": 1,
+            "new_tokens": [
+              "ci"
+            ]
+          }
+        }
+      },
+      "ocr": {
+        "avg_drift": 0.09333333333333334,
+        "avg_length_delta": 2.2730158730158725,
+        "avg_perplexity_delta": 0.09333333333333334,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 1.2666666666666664,
+            "perplexity_delta": 0.06,
+            "oov_count": 2,
+            "new_tokens": [
+              "ps",
+              "1"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.12,
+            "token_length_delta_pct": 2.8857142857142857,
+            "perplexity_delta": 0.12,
+            "oov_count": 1,
+            "new_tokens": [
+              "0"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.1,
+            "token_length_delta_pct": 2.666666666666666,
+            "perplexity_delta": 0.1,
+            "oov_count": 0,
+            "new_tokens": []
+          }
+        }
+      },
+      "transliteration": {
+        "avg_drift": 0.04,
+        "avg_length_delta": 1.1555555555555557,
+        "avg_perplexity_delta": 0.04,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.04,
+            "token_length_delta_pct": 1.6666666666666665,
+            "perplexity_delta": 0.04,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 1,
+            "perplexity_delta": 0.02,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 0.8,
+            "perplexity_delta": 0.06,
+            "oov_count": 1,
+            "new_tokens": [
+              "`"
+            ]
+          }
+        }
+      }
+    },
+    "avg_token_drift": 0.08222222222222222,
+    "avg_token_length_delta": 1.7232804232804233,
+    "avg_perplexity_delta": 0.08222222222222222,
+    "max_token_length_delta": 20,
+    "vocabulary_inflation": 6,
+    "robust_tokens_pct": 91.77777777777779
+  },
+  {
+    "lang": "english",
+    "vocab_size": 1000,
+    "test_words": 400,
+    "noise_type_results": {
+      "spelling": {
+        "avg_drift": 0.12,
+        "avg_length_delta": 1.906349206349206,
+        "avg_perplexity_delta": 0.12,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.06,
+            "oov_count": 1,
+            "new_tokens": [
+              "yp"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.14,
+            "token_length_delta_pct": 2.1190476190476186,
+            "perplexity_delta": 0.14,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.16,
+            "token_length_delta_pct": 3.6,
+            "perplexity_delta": 0.16,
+            "oov_count": 0,
+            "new_tokens": []
+          }
+        }
+      },
+      "ocr": {
+        "avg_drift": 0.08,
+        "avg_length_delta": 1.6666666666666667,
+        "avg_perplexity_delta": 0.08,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 0.5,
+            "perplexity_delta": 0.02,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.08,
+            "token_length_delta_pct": 2.333333333333333,
+            "perplexity_delta": 0.08,
+            "oov_count": 1,
+            "new_tokens": [
+              "rh"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.14,
+            "token_length_delta_pct": 2.1666666666666665,
+            "perplexity_delta": 0.14,
+            "oov_count": 4,
+            "new_tokens": [
+              "cus</w>",
+              "q",
+              "pos"
+            ]
+          }
+        }
+      },
+      "transliteration": {
+        "avg_drift": 0.06,
+        "avg_length_delta": 0.7777777777777777,
+        "avg_perplexity_delta": 0.06,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 0.6666666666666665,
+            "perplexity_delta": 0.02,
+            "oov_count": 1,
+            "new_tokens": [
+              "q"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.08,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.08,
+            "oov_count": 2,
+            "new_tokens": [
+              "ook",
+              "if"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.08,
+            "token_length_delta_pct": 1.6666666666666665,
+            "perplexity_delta": 0.08,
+            "oov_count": 1,
+            "new_tokens": [
+              "q"
+            ]
+          }
+        }
+      }
+    },
+    "avg_token_drift": 0.08666666666666667,
+    "avg_token_length_delta": 1.4502645502645501,
+    "avg_perplexity_delta": 0.08666666666666667,
+    "max_token_length_delta": 50,
+    "vocabulary_inflation": 7,
+    "robust_tokens_pct": 91.33333333333333
+  },
+  {
+    "lang": "english",
+    "vocab_size": 2000,
+    "test_words": 400,
+    "noise_type_results": {
+      "spelling": {
+        "avg_drift": 0.09333333333333334,
+        "avg_length_delta": 2.006349206349206,
+        "avg_perplexity_delta": 0.09333333333333334,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.02,
+            "oov_count": 1,
+            "new_tokens": [
+              "prop"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.14,
+            "token_length_delta_pct": 3.3999999999999995,
+            "perplexity_delta": 0.14,
+            "oov_count": 1,
+            "new_tokens": [
+              "esses</w>"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.12,
+            "token_length_delta_pct": 2.6190476190476186,
+            "perplexity_delta": 0.12,
+            "oov_count": 2,
+            "new_tokens": [
+              "q",
+              "oo"
+            ]
+          }
+        }
+      },
+      "ocr": {
+        "avg_drift": 0.08666666666666667,
+        "avg_length_delta": 1.0999999999999999,
+        "avg_perplexity_delta": 0.08666666666666667,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.12,
+            "token_length_delta_pct": 2.4,
+            "perplexity_delta": 0.12,
+            "oov_count": 2,
+            "new_tokens": [
+              "out",
+              "bro"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.14,
+            "token_length_delta_pct": 0.9,
+            "perplexity_delta": 0.14,
+            "oov_count": 3,
+            "new_tokens": [
+              "1",
+              "ah",
+              "ack"
+            ]
+          }
+        }
+      },
+      "transliteration": {
+        "avg_drift": 0.08666666666666667,
+        "avg_length_delta": 1.222222222222222,
+        "avg_perplexity_delta": 0.08666666666666667,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.02,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.04,
+            "token_length_delta_pct": 0.4,
+            "perplexity_delta": 0.04,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.2,
+            "token_length_delta_pct": 3.266666666666666,
+            "perplexity_delta": 0.2,
+            "oov_count": 2,
+            "new_tokens": [
+              "ci",
+              "q"
+            ]
+          }
+        }
+      }
+    },
+    "avg_token_drift": 0.08888888888888889,
+    "avg_token_length_delta": 1.4428571428571428,
+    "avg_perplexity_delta": 0.08888888888888889,
+    "max_token_length_delta": 0,
+    "vocabulary_inflation": 10,
+    "robust_tokens_pct": 91.11111111111111
+  }
+]

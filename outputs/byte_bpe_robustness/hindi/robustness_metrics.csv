@@ -1,0 +1,4 @@
+lang,vocab_size,avg_token_drift,avg_token_length_delta,max_token_length_delta,vocabulary_inflation,robust_tokens_pct
+hindi,500,0.0667,0.62,0.00,7,93.33
+hindi,1000,0.0733,0.78,20.00,14,92.67
+hindi,2000,0.1178,2.21,40.00,25,88.22

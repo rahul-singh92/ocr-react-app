@@ -1,0 +1,165 @@
+{
+  "vocabulary_lookup": [
+    {
+      "name": "HashMap",
+      "avg_latency_us": "0.16",
+      "p50_latency_us": "0.13",
+      "p95_latency_us": "0.25",
+      "p99_latency_us": "0.79",
+      "max_latency_us": "1.08",
+      "throughput_kops": "633501.80",
+      "memory_mb": "0.02"
+    },
+    {
+      "name": "Trie",
+      "avg_latency_us": "0.19",
+      "p50_latency_us": "0.17",
+      "p95_latency_us": "0.29",
+      "p99_latency_us": "0.42",
+      "max_latency_us": "1.21",
+      "throughput_kops": "542864.60",
+      "memory_mb": "0.01"
+    },
+    {
+      "name": "BinarySearch",
+      "avg_latency_us": "1.18",
+      "p50_latency_us": "1.04",
+      "p95_latency_us": "1.33",
+      "p99_latency_us": "4.42",
+      "max_latency_us": "7.38",
+      "throughput_kops": "86194.33",
+      "memory_mb": "0.00"
+    }
+  ],
+  "tokenization": [
+    {
+      "structure": "HashMap",
+      "avg_latency_us": "36.25",
+      "p50_latency_us": "26.88",
+      "p95_latency_us": "54.17",
+      "p99_latency_us": "227.38",
+      "throughput_docs_per_sec": "4138213"
+    },
+    {
+      "structure": "Trie",
+      "avg_latency_us": "29.08",
+      "p50_latency_us": "25.25",
+      "p95_latency_us": "48.04",
+      "p99_latency_us": "61.63",
+      "throughput_docs_per_sec": "5158137"
+    },
+    {
+      "structure": "BinarySearch",
+      "avg_latency_us": "30.76",
+      "p50_latency_us": "25.08",
+      "p95_latency_us": "45.33",
+      "p99_latency_us": "60.63",
+      "throughput_docs_per_sec": "4875764"
+    }
+  ],
+  "batching": [
+    {
+      "batch_size": 1,
+      "time_ms": "2.82",
+      "throughput_docs_per_sec": "35456"
+    },
+    {
+      "batch_size": 4,
+      "time_ms": "2.49",
+      "throughput_docs_per_sec": "40116"
+    },
+    {
+      "batch_size": 8,
+      "time_ms": "2.80",
+      "throughput_docs_per_sec": "35744"
+    },
+    {
+      "batch_size": 16,
+      "time_ms": "2.54",
+      "throughput_docs_per_sec": "39299"
+    },
+    {
+      "batch_size": 32,
+      "time_ms": "2.55",
+      "throughput_docs_per_sec": "39224"
+    }
+  ],
+  "e2e_inference": [
+    {
+      "device": "Desktop (CPU)",
+      "text_length": 20,
+      "token_count": 10,
+      "tokenize_us": "28.13",
+      "embedding_us": "15.75",
+      "inference_us": "5.96",
+      "total_e2e_us": "49.83",
+      "breakdownPercent": {
+        "tokenize": "56.4",
+        "embedding": "31.6",
+        "inference": "12.0"
+      }
+    },
+    {
+      "device": "Mobile (Android)",
+      "text_length": 20,
+      "token_count": 10,
+      "tokenize_us": "56.01",
+      "embedding_us": "3.30",
+      "inference_us": "1.38",
+      "total_e2e_us": "60.68",
+      "breakdownPercent": {
+        "tokenize": "92.3",
+        "embedding": "5.4",
+        "inference": "2.3"
+      }
+    },
+    {
+      "device": "IoT/Edge",
+      "text_length": 20,
+      "token_count": 10,
+      "tokenize_us": "108.06",
+      "embedding_us": "2.19",
+      "inference_us": "1.89",
+      "total_e2e_us": "112.14",
+      "breakdownPercent": {
+        "tokenize": "96.4",
+        "embedding": "2.0",
+        "inference": "1.7"
+      }
+    },
+    {
+      "device": "Embedded MCU",
+      "text_length": 20,
+      "token_count": 10,
+      "tokenize_us": "155.84",
+      "embedding_us": "2.92",
+      "inference_us": "2.29",
+      "total_e2e_us": "161.05",
+      "breakdownPercent": {
+        "tokenize": "96.8",
+        "embedding": "1.8",
+        "inference": "1.4"
+      }
+    }
+  ],
+  "memory_profile": [
+    {
+      "structure": "HashMap",
+      "vocab_memory_mb": "0.02",
+      "merges_memory_estimate_kb": "5.86",
+      "total_tokenizer_estimate_mb": "0.03"
+    },
+    {
+      "structure": "Trie",
+      "vocab_memory_mb": "0.01",
+      "merges_memory_estimate_kb": "5.86",
+      "total_tokenizer_estimate_mb": "0.02"
+    },
+    {
+      "structure": "BinarySearch",
+      "vocab_memory_mb": "0.00",
+      "merges_memory_estimate_kb": "5.86",
+      "total_tokenizer_estimate_mb": "0.01"
+    }
+  ]
+}

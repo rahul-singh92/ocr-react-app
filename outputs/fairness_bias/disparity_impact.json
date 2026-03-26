@@ -1,0 +1,30 @@
+{
+  "analysis": [
+    {
+      "vocab_size": 500,
+      "min_group_accuracy": "0.0000",
+      "max_group_accuracy": "0.0000",
+      "disparate_impact_ratio": "0.0000",
+      "performance_gap_pct": "0.00"
+    },
+    {
+      "vocab_size": 1000,
+      "min_group_accuracy": "0.0000",
+      "max_group_accuracy": "0.0000",
+      "disparate_impact_ratio": "0.0000",
+      "performance_gap_pct": "0.00"
+    },
+    {
+      "vocab_size": 2000,
+      "min_group_accuracy": "0.0000",
+      "max_group_accuracy": "0.0000",
+      "disparate_impact_ratio": "0.0000",
+      "performance_gap_pct": "0.00"
+    }
+  ],
+  "groups": [
+    "english",
+    "hindi",
+    "codemixed"
+  ]
+}

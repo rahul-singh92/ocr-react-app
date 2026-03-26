@@ -1,0 +1,23 @@
+{
+  "lookup_structures": [
+    {
+      "structure": "HashMap",
+      "efficiency_score": "6250.00",
+      "memory_footprint": "0.02",
+      "recommendation": "Best throughput"
+    },
+    {
+      "structure": "Trie",
+      "efficiency_score": "5263.16",
+      "memory_footprint": "0.01",
+      "recommendation": "Best memory"
+    },
+    {
+      "structure": "BinarySearch",
+      "efficiency_score": "847.46",
+      "memory_footprint": "0.00",
+      "recommendation": "Cache-friendly"
+    }
+  ],
+  "best_structure_for_edge": "HashMap (lowest latency) or Trie (lowest memory)"
+}

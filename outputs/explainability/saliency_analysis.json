@@ -1,0 +1,89 @@
+[
+  {
+    "text": "This is great and wonderful",
+    "predictions": {
+      "sentiment": "positive"
+    },
+    "top_contributors": [
+      {
+        "token": "re",
+        "token_idx": 7,
+        "saliency_score": 0.8400000000000001,
+        "category": "positive",
+        "importance": 0.8400000000000001
+      },
+      {
+        "token": "an",
+        "token_idx": 10,
+        "saliency_score": 0.8400000000000001,
+        "category": "positive",
+        "importance": 0.8400000000000001
+      },
+      {
+        "token": "</w>",
+        "token_idx": 19,
+        "saliency_score": 0.18000000000000002,
+        "category": "neutral",
+        "importance": 0.18000000000000002
+      }
+    ]
+  },
+  {
+    "text": "This is terrible and awful",
+    "predictions": {
+      "sentiment": "positive"
+    },
+    "top_contributors": [
+      {
+        "token": "an",
+        "token_idx": 14,
+        "saliency_score": 0.8400000000000001,
+        "category": "positive",
+        "importance": 0.8400000000000001
+      },
+      {
+        "token": "</w>",
+        "token_idx": 21,
+        "saliency_score": 0.18000000000000002,
+        "category": "neutral",
+        "importance": 0.18000000000000002
+      },
+      {
+        "token": "t",
+        "token_idx": 0,
+        "saliency_score": 0.12000000000000001,
+        "category": "negative",
+        "importance": 0.12000000000000001
+      }
+    ]
+  },
+  {
+    "text": "This is okay and normal",
+    "predictions": {
+      "sentiment": "positive"
+    },
+    "top_contributors": [
+      {
+        "token": "an",
+        "token_idx": 11,
+        "saliency_score": 0.8400000000000001,
+        "category": "positive",
+        "importance": 0.8400000000000001
+      },
+      {
+        "token": "y",
+        "token_idx": 9,
+        "saliency_score": 0.8200000000000001,
+        "category": "positive",
+        "importance": 0.8200000000000001
+      },
+      {
+        "token": "m",
+        "token_idx": 16,
+        "saliency_score": 0.8200000000000001,
+        "category": "positive",
+        "importance": 0.8200000000000001
+      }
+    ]
+  }
+]

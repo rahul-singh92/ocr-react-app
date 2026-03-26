@@ -1,0 +1,4 @@
+vocab_size,english_oov,hindi_oov,codemixed_oov,di_ratio,max_oov_disparity,perf_gap_pct
+500,0.0000,0.0000,0.0000,0.0000,0.0000,0.00
+1000,0.0000,0.0000,0.0000,0.0000,0.0000,0.00
+2000,0.0000,0.0000,0.0000,0.0000,0.0000,0.00

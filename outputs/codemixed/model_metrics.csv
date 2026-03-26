@@ -1,0 +1,4 @@
+vocab_size,eng_frag_pct,hin_frag_pct,mix_frag_pct,eng_eff,hin_eff,mix_eff,cross_lingual_gap_pct
+500,23.51,25.39,35.65,2.12,2.02,1.99,1.88
+1000,6.13,4.32,54.04,6.59,6.75,3.98,1.82
+2000,0.00,0.00,56.35,9.34,7.93,4.01,0.00

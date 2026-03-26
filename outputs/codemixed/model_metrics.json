@@ -1,0 +1,86 @@
+[
+  {
+    "vocab_size": 500,
+    "english": {
+      "label": "English",
+      "sample_count": 100,
+      "avg_fragmentation": 23.514682539682543,
+      "avg_efficiency": 2.1238650793650784,
+      "max_fragmentation": 100,
+      "min_efficiency": 1
+    },
+    "hindi": {
+      "label": "Hindi",
+      "sample_count": 100,
+      "avg_fragmentation": 25.394444444444442,
+      "avg_efficiency": 2.0208492063492063,
+      "max_fragmentation": 77.77777777777779,
+      "min_efficiency": 1
+    },
+    "codemixed": {
+      "label": "Code-Mixed",
+      "sample_count": 100,
+      "avg_fragmentation": 35.65440302152343,
+      "avg_efficiency": 1.9926127089210275,
+      "max_fragmentation": 68.75,
+      "min_efficiency": 1.55
+    },
+    "cross_lingual_gap": 1.8797619047618994
+  },
+  {
+    "vocab_size": 1000,
+    "english": {
+      "label": "English",
+      "sample_count": 100,
+      "avg_fragmentation": 6.133333333333333,
+      "avg_efficiency": 6.593166666666665,
+      "max_fragmentation": 50,
+      "min_efficiency": 1.3333333333333333
+    },
+    "hindi": {
+      "label": "Hindi",
+      "sample_count": 100,
+      "avg_fragmentation": 4.3166666666666655,
+      "avg_efficiency": 6.745999999999998,
+      "max_fragmentation": 60,
+      "min_efficiency": 1.4
+    },
+    "codemixed": {
+      "label": "Code-Mixed",
+      "sample_count": 100,
+      "avg_fragmentation": 54.03898046398046,
+      "avg_efficiency": 3.983924603174602,
+      "max_fragmentation": 80,
+      "min_efficiency": 2.4545454545454546
+    },
+    "cross_lingual_gap": 1.8166666666666673
+  },
+  {
+    "vocab_size": 2000,
+    "english": {
+      "label": "English",
+      "sample_count": 100,
+      "avg_fragmentation": 0,
+      "avg_efficiency": 9.34,
+      "max_fragmentation": 0,
+      "min_efficiency": 3
+    },
+    "hindi": {
+      "label": "Hindi",
+      "sample_count": 100,
+      "avg_fragmentation": 0,
+      "avg_efficiency": 7.93,
+      "max_fragmentation": 0,
+      "min_efficiency": 3
+    },
+    "codemixed": {
+      "label": "Code-Mixed",
+      "sample_count": 100,
+      "avg_fragmentation": 56.348040848040846,
+      "avg_efficiency": 4.0128525641025625,
+      "max_fragmentation": 80,
+      "min_efficiency": 2.4545454545454546
+    },
+    "cross_lingual_gap": 0
+  }
+]

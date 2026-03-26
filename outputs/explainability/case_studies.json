@@ -1,0 +1,1043 @@
+[
+  {
+    "title": "Case Study 1: Impact of Token Boundaries on Sentiment",
+    "input": "This is absolutely wonderful and amazing!",
+    "description": "Demonstrates how token boundaries affect sentiment prediction",
+    "predicted_analysis": {
+      "charLevel": "Tokenizes each character separately, diluting sentiment signals",
+      "wordLevel": "Captures 'wonderful' and 'amazing' as complete units, clear sentiment",
+      "bpe": "Merges common subwords, efficient representation of sentiment-bearing tokens"
+    },
+    "tokenizer_comparisons": [
+      {
+        "name": "Character-Level",
+        "tokens": [
+          "T",
+          "h",
+          "i",
+          "s",
+          "</s>",
+          "i",
+          "s",
+          "</s>",
+          "a",
+          "b",
+          "s",
+          "o",
+          "l",
+          "u",
+          "t",
+          "e",
+          "l",
+          "y",
+          "</s>",
+          "w",
+          "o",
+          "n",
+          "d",
+          "e",
+          "r",
+          "f",
+          "u",
+          "l",
+          "</s>",
+          "a"
+        ],
+        "count": 41,
+        "compression": "1.00",
+        "top_saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "i",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "s",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 4,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          }
+        ]
+      },
+      {
+        "name": "Word-Level",
+        "tokens": [
+          "this",
+          "is",
+          "absolutely",
+          "wonderful",
+          "and",
+          "amazing!"
+        ],
+        "count": 6,
+        "compression": "6.83",
+        "top_saliencies": [
+          {
+            "token": "this",
+            "token_idx": 0,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          },
+          {
+            "token": "is",
+            "token_idx": 1,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "absolutely",
+            "token_idx": 2,
+            "saliency_score": 0.2,
+            "category": "neutral",
+            "importance": 0.2
+          },
+          {
+            "token": "wonderful",
+            "token_idx": 3,
+            "saliency_score": 0.9800000000000001,
+            "category": "positive",
+            "importance": 0.9800000000000001
+          },
+          {
+            "token": "and",
+            "token_idx": 4,
+            "saliency_score": 0.06,
+            "category": "neutral",
+            "importance": 0.06
+          }
+        ]
+      },
+      {
+        "name": "BPE (30 merges)",
+        "tokens": [
+          "t",
+          "h",
+          "is",
+          "</w>",
+          "is",
+          "</w>",
+          "a",
+          "b",
+          "s",
+          "o",
+          "l",
+          "u",
+          "t",
+          "el",
+          "y",
+          "</w>",
+          "w",
+          "on",
+          "d",
+          "er",
+          "f",
+          "u",
+          "l",
+          "</w>",
+          "an",
+          "d",
+          "</w>",
+          "a",
+          "m",
+          "a"
+        ],
+        "count": 34,
+        "compression": "1.21",
+        "top_saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "is",
+            "token_idx": 2,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "</w>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "is",
+            "token_idx": 4,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Case Study 2: Handling of Unknown Words",
+    "input": "The neuromorphic algorithm optimized performance",
+    "description": "Shows how tokenizers handle rare/technical vocabulary",
+    "predicted_analysis": {
+      "charLevel": "Maintains perfect reconstruction but very verbose",
+      "wordLevel": "Splits on word boundaries, may miss subword patterns",
+      "bpe": "Can represent 'neuromorphic' as common subunits if pre-trained appropriately"
+    },
+    "tokenizer_comparisons": [
+      {
+        "name": "Character-Level",
+        "tokens": [
+          "T",
+          "h",
+          "e",
+          "</s>",
+          "n",
+          "e",
+          "u",
+          "r",
+          "o",
+          "m",
+          "o",
+          "r",
+          "p",
+          "h",
+          "i",
+          "c",
+          "</s>",
+          "a",
+          "l",
+          "g",
+          "o",
+          "r",
+          "i",
+          "t",
+          "h",
+          "m",
+          "</s>",
+          "o",
+          "p",
+          "t"
+        ],
+        "count": 48,
+        "compression": "1.00",
+        "top_saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "n",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          }
+        ]
+      },
+      {
+        "name": "Word-Level",
+        "tokens": [
+          "the",
+          "neuromorphic",
+          "algorithm",
+          "optimized",
+          "performance"
+        ],
+        "count": 5,
+        "compression": "9.60",
+        "top_saliencies": [
+          {
+            "token": "the",
+            "token_idx": 0,
+            "saliency_score": 0.16,
+            "category": "neutral",
+            "importance": 0.16
+          },
+          {
+            "token": "neuromorphic",
+            "token_idx": 1,
+            "saliency_score": 0.24,
+            "category": "neutral",
+            "importance": 0.24
+          },
+          {
+            "token": "algorithm",
+            "token_idx": 2,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          },
+          {
+            "token": "optimized",
+            "token_idx": 3,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          },
+          {
+            "token": "performance",
+            "token_idx": 4,
+            "saliency_score": 0.32000000000000006,
+            "category": "neutral",
+            "importance": 0.32000000000000006
+          }
+        ]
+      },
+      {
+        "name": "BPE (30 merges)",
+        "tokens": [
+          "t",
+          "h",
+          "e",
+          "</w>",
+          "n",
+          "e",
+          "u",
+          "ro",
+          "m",
+          "or",
+          "ph",
+          "ic",
+          "</w>",
+          "al",
+          "g",
+          "or",
+          "it",
+          "h",
+          "m",
+          "</w>",
+          "o",
+          "p",
+          "t",
+          "i",
+          "m",
+          "i",
+          "z",
+          "ed",
+          "</w>",
+          "p"
+        ],
+        "count": 38,
+        "compression": "1.26",
+        "top_saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "n",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Case Study 3: Multilingual Code-Switching",
+    "input": "We love namaste and samosa",
+    "description": "Tests tokenization of mixed English-Hindi content",
+    "predicted_analysis": {
+      "charLevel": "Universal but highly fragmented",
+      "wordLevel": "Simple but misses script-specific patterns",
+      "bpe": "Can learn script-aware subwords if trained on multilingual data"
+    },
+    "tokenizer_comparisons": [
+      {
+        "name": "Character-Level",
+        "tokens": [
+          "W",
+          "e",
+          "</s>",
+          "l",
+          "o",
+          "v",
+          "e",
+          "</s>",
+          "n",
+          "a",
+          "m",
+          "a",
+          "s",
+          "t",
+          "e",
+          "</s>",
+          "a",
+          "n",
+          "d",
+          "</s>",
+          "s",
+          "a",
+          "m",
+          "o",
+          "s",
+          "a"
+        ],
+        "count": 26,
+        "compression": "1.00",
+        "top_saliencies": [
+          {
+            "token": "w",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "e",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 2,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "l",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          }
+        ]
+      },
+      {
+        "name": "Word-Level",
+        "tokens": [
+          "we",
+          "love",
+          "namaste",
+          "and",
+          "samosa"
+        ],
+        "count": 5,
+        "compression": "5.20",
+        "top_saliencies": [
+          {
+            "token": "we",
+            "token_idx": 0,
+            "saliency_score": 0.9400000000000001,
+            "category": "positive",
+            "importance": 0.9400000000000001
+          },
+          {
+            "token": "love",
+            "token_idx": 1,
+            "saliency_score": 0.8800000000000001,
+            "category": "positive",
+            "importance": 0.8800000000000001
+          },
+          {
+            "token": "namaste",
+            "token_idx": 2,
+            "saliency_score": 0.13999999999999999,
+            "category": "neutral",
+            "importance": 0.13999999999999999
+          },
+          {
+            "token": "and",
+            "token_idx": 3,
+            "saliency_score": 0.06,
+            "category": "neutral",
+            "importance": 0.06
+          },
+          {
+            "token": "samosa",
+            "token_idx": 4,
+            "saliency_score": 0.22,
+            "category": "neutral",
+            "importance": 0.22
+          }
+        ]
+      },
+      {
+        "name": "BPE (30 merges)",
+        "tokens": [
+          "w",
+          "e",
+          "</w>",
+          "l",
+          "o",
+          "v",
+          "e",
+          "</w>",
+          "n",
+          "a",
+          "m",
+          "a",
+          "st",
+          "e",
+          "</w>",
+          "an",
+          "d",
+          "</w>",
+          "s",
+          "a",
+          "m",
+          "o",
+          "s",
+          "a",
+          "</w>"
+        ],
+        "count": 25,
+        "compression": "1.04",
+        "top_saliencies": [
+          {
+            "token": "w",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "e",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 2,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "l",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Case Study 4: Spelling Variations & Robustness",
+    "input": "Color vs colour - British and American spellings",
+    "description": "Evaluates robustness to spelling variations",
+    "predicted_analysis": {
+      "charLevel": "Handles both naturally at cost of more tokens",
+      "wordLevel": "Treats as completely different tokens, poor generalization",
+      "bpe": "May map both to shared root 'col' + endings, better generalization"
+    },
+    "tokenizer_comparisons": [
+      {
+        "name": "Character-Level",
+        "tokens": [
+          "C",
+          "o",
+          "l",
+          "o",
+          "r",
+          "</s>",
+          "v",
+          "s",
+          "</s>",
+          "c",
+          "o",
+          "l",
+          "o",
+          "u",
+          "r",
+          "</s>",
+          "-",
+          "</s>",
+          "B",
+          "r",
+          "i",
+          "t",
+          "i",
+          "s",
+          "h",
+          "</s>",
+          "a",
+          "n",
+          "d",
+          "</s>"
+        ],
+        "count": 48,
+        "compression": "1.00",
+        "top_saliencies": [
+          {
+            "token": "c",
+            "token_idx": 0,
+            "saliency_score": 0.92,
+            "category": "positive",
+            "importance": 0.92
+          },
+          {
+            "token": "o",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          }
+        ]
+      },
+      {
+        "name": "Word-Level",
+        "tokens": [
+          "color",
+          "vs",
+          "colour",
+          "-",
+          "british",
+          "and",
+          "american",
+          "spellings"
+        ],
+        "count": 8,
+        "compression": "6.00",
+        "top_saliencies": [
+          {
+            "token": "color",
+            "token_idx": 0,
+            "saliency_score": 0.2,
+            "category": "neutral",
+            "importance": 0.2
+          },
+          {
+            "token": "vs",
+            "token_idx": 1,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "colour",
+            "token_idx": 2,
+            "saliency_score": 0.12,
+            "category": "neutral",
+            "importance": 0.12
+          },
+          {
+            "token": "-",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "neutral",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "british",
+            "token_idx": 4,
+            "saliency_score": 0.13999999999999999,
+            "category": "neutral",
+            "importance": 0.13999999999999999
+          }
+        ]
+      },
+      {
+        "name": "BPE (30 merges)",
+        "tokens": [
+          "c",
+          "o",
+          "l",
+          "or",
+          "</w>",
+          "v",
+          "s",
+          "</w>",
+          "c",
+          "o",
+          "l",
+          "ou",
+          "r",
+          "</w>",
+          "-",
+          "</w>",
+          "b",
+          "r",
+          "it",
+          "is",
+          "h",
+          "</w>",
+          "an",
+          "d",
+          "</w>",
+          "a",
+          "m",
+          "er",
+          "ic",
+          "an"
+        ],
+        "count": 38,
+        "compression": "1.26",
+        "top_saliencies": [
+          {
+            "token": "c",
+            "token_idx": 0,
+            "saliency_score": 0.92,
+            "category": "positive",
+            "importance": 0.92
+          },
+          {
+            "token": "o",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "or",
+            "token_idx": 3,
+            "saliency_score": -0.76,
+            "category": "negative",
+            "importance": 0.76
+          },
+          {
+            "token": "</w>",
+            "token_idx": 4,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Case Study 5: Technical/Scientific Text",
+    "input": "The pH adjustment decreased CO2 emissions",
+    "description": "Handling of technical abbreviations and mixed alphanumeric",
+    "predicted_analysis": {
+      "charLevel": "Preserves all information but verbose",
+      "wordLevel": "Treats punctuation separately from content",
+      "bpe": "Can solidify common patterns like 'CO2' as single tokens"
+    },
+    "tokenizer_comparisons": [
+      {
+        "name": "Character-Level",
+        "tokens": [
+          "T",
+          "h",
+          "e",
+          "</s>",
+          "p",
+          "H",
+          "</s>",
+          "a",
+          "d",
+          "j",
+          "u",
+          "s",
+          "t",
+          "m",
+          "e",
+          "n",
+          "t",
+          "</s>",
+          "d",
+          "e",
+          "c",
+          "r",
+          "e",
+          "a",
+          "s",
+          "e",
+          "d",
+          "</s>",
+          "C",
+          "O"
+        ],
+        "count": 41,
+        "compression": "1.00",
+        "top_saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "p",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          }
+        ]
+      },
+      {
+        "name": "Word-Level",
+        "tokens": [
+          "the",
+          "ph",
+          "adjustment",
+          "decreased",
+          "co2",
+          "emissions"
+        ],
+        "count": 6,
+        "compression": "6.83",
+        "top_saliencies": [
+          {
+            "token": "the",
+            "token_idx": 0,
+            "saliency_score": 0.16,
+            "category": "neutral",
+            "importance": 0.16
+          },
+          {
+            "token": "ph",
+            "token_idx": 1,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "adjustment",
+            "token_idx": 2,
+            "saliency_score": 0.2,
+            "category": "neutral",
+            "importance": 0.2
+          },
+          {
+            "token": "decreased",
+            "token_idx": 3,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          },
+          {
+            "token": "co2",
+            "token_idx": 4,
+            "saliency_score": 0.06,
+            "category": "neutral",
+            "importance": 0.06
+          }
+        ]
+      },
+      {
+        "name": "BPE (30 merges)",
+        "tokens": [
+          "t",
+          "h",
+          "e",
+          "</w>",
+          "ph",
+          "</w>",
+          "a",
+          "d",
+          "j",
+          "u",
+          "st",
+          "m",
+          "en",
+          "t",
+          "</w>",
+          "d",
+          "e",
+          "c",
+          "re",
+          "a",
+          "s",
+          "ed",
+          "</w>",
+          "c",
+          "o",
+          "2",
+          "</w>",
+          "e",
+          "m",
+          "is"
+        ],
+        "count": 35,
+        "compression": "1.17",
+        "top_saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "ph",
+            "token_idx": 4,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          }
+        ]
+      }
+    ]
+  }
+]

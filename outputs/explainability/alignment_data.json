@@ -1,0 +1,4250 @@
+[
+  {
+    "text": "amazing wonderful good",
+    "alignments": {
+      "character-level": {
+        "tokens": [
+          "a",
+          "m",
+          "a",
+          "z",
+          "i",
+          "n",
+          "g",
+          "</s>",
+          "w",
+          "o",
+          "n",
+          "d",
+          "e",
+          "r",
+          "f",
+          "u",
+          "l",
+          "</s>",
+          "g",
+          "o",
+          "o",
+          "d"
+        ],
+        "alignments": [
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "a",
+            "tokenIdx": 0
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "m",
+            "tokenIdx": 1
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "a",
+            "tokenIdx": 2
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "z",
+            "tokenIdx": 3
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "i",
+            "tokenIdx": 4
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "n",
+            "tokenIdx": 5
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "g",
+            "tokenIdx": 6
+          },
+          {
+            "char": " ",
+            "charIdx": 7,
+            "token": "</s>",
+            "tokenIdx": 7
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "w",
+            "tokenIdx": 8
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "o",
+            "tokenIdx": 9
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "n",
+            "tokenIdx": 10
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "d",
+            "tokenIdx": 11
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "e",
+            "tokenIdx": 12
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "r",
+            "tokenIdx": 13
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "f",
+            "tokenIdx": 14
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "u",
+            "tokenIdx": 15
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "l",
+            "tokenIdx": 16
+          },
+          {
+            "char": " ",
+            "charIdx": 17,
+            "token": "</s>",
+            "tokenIdx": 17
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "g",
+            "tokenIdx": 18
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "o",
+            "tokenIdx": 19
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "o",
+            "tokenIdx": 20
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "d",
+            "tokenIdx": 21
+          }
+        ],
+        "saliencies": [
+          {
+            "token": "a",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "m",
+            "token_idx": 1,
+            "saliency_score": 0.8200000000000001,
+            "category": "positive",
+            "importance": 0.8200000000000001
+          },
+          {
+            "token": "a",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "z",
+            "token_idx": 3,
+            "saliency_score": 0.8200000000000001,
+            "category": "positive",
+            "importance": 0.8200000000000001
+          },
+          {
+            "token": "i",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "n",
+            "token_idx": 5,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "g",
+            "token_idx": 6,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 7,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "w",
+            "token_idx": 8,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 9,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "n",
+            "token_idx": 10,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "d",
+            "token_idx": 11,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 12,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 13,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "f",
+            "token_idx": 14,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "u",
+            "token_idx": 15,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 16,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 17,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "g",
+            "token_idx": 18,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 19,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 20,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "d",
+            "token_idx": 21,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          }
+        ]
+      },
+      "word-level": {
+        "tokens": [
+          "amazing",
+          "wonderful",
+          "good"
+        ],
+        "alignments": [
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "amazing",
+            "tokenIdx": 0
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "wonderful",
+            "tokenIdx": 1
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "good",
+            "tokenIdx": 2
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "good",
+            "tokenIdx": 2
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "good",
+            "tokenIdx": 2
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "good",
+            "tokenIdx": 2
+          }
+        ],
+        "saliencies": [
+          {
+            "token": "amazing",
+            "token_idx": 0,
+            "saliency_score": 1,
+            "category": "positive",
+            "importance": 1.04
+          },
+          {
+            "token": "wonderful",
+            "token_idx": 1,
+            "saliency_score": 0.9800000000000001,
+            "category": "positive",
+            "importance": 0.9800000000000001
+          },
+          {
+            "token": "good",
+            "token_idx": 2,
+            "saliency_score": 0.9800000000000001,
+            "category": "positive",
+            "importance": 0.9800000000000001
+          }
+        ]
+      },
+      "bpe": {
+        "tokens": [
+          "a",
+          "m",
+          "a",
+          "z",
+          "ing",
+          "</w>",
+          "w",
+          "on",
+          "d",
+          "er",
+          "f",
+          "ul",
+          "</w>",
+          "g",
+          "o",
+          "o",
+          "d",
+          "</w>"
+        ],
+        "alignments": [
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "a",
+            "tokenIdx": 0,
+            "explanation": "char 'a' at position 0"
+          },
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "m",
+            "tokenIdx": 1,
+            "explanation": "char 'm' at position 1"
+          },
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "a",
+            "tokenIdx": 2,
+            "explanation": "char 'a' at position 2"
+          },
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "z",
+            "tokenIdx": 3,
+            "explanation": "char 'z' at position 3"
+          },
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "ing",
+            "tokenIdx": 4,
+            "explanation": "merged 'in' + 'g'"
+          },
+          {
+            "char": "a",
+            "charIdx": 0,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "m",
+            "charIdx": 1,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "a",
+            "charIdx": 2,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "z",
+            "charIdx": 3,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "n",
+            "charIdx": 5,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "g",
+            "charIdx": 6,
+            "token": "</w>",
+            "tokenIdx": 5,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "w",
+            "tokenIdx": 6,
+            "explanation": "char 'w' at position 0"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "on",
+            "tokenIdx": 7,
+            "explanation": "merged 'o' + 'n'"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "d",
+            "tokenIdx": 8,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "er",
+            "tokenIdx": 9,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "f",
+            "tokenIdx": 10,
+            "explanation": "char 'f' at position 6"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "ul",
+            "tokenIdx": 11,
+            "explanation": "merged 'u' + 'l'"
+          },
+          {
+            "char": "w",
+            "charIdx": 8,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "o",
+            "charIdx": 9,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "n",
+            "charIdx": 10,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "d",
+            "charIdx": 11,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "e",
+            "charIdx": 12,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "r",
+            "charIdx": 13,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "f",
+            "charIdx": 14,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "u",
+            "charIdx": 15,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "l",
+            "charIdx": 16,
+            "token": "</w>",
+            "tokenIdx": 12,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "g",
+            "tokenIdx": 13,
+            "explanation": "char 'g' at position 0"
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "g",
+            "tokenIdx": 13,
+            "explanation": "char 'g' at position 0"
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "g",
+            "tokenIdx": 13,
+            "explanation": "char 'g' at position 0"
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "g",
+            "tokenIdx": 13,
+            "explanation": "char 'g' at position 0"
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "o",
+            "tokenIdx": 14,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "o",
+            "tokenIdx": 14,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "o",
+            "tokenIdx": 14,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "o",
+            "tokenIdx": 14,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 2"
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 2"
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 2"
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 2"
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "d",
+            "tokenIdx": 16,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "d",
+            "tokenIdx": 16,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "d",
+            "tokenIdx": 16,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "d",
+            "tokenIdx": 16,
+            "explanation": "char 'd' at position 3"
+          },
+          {
+            "char": "g",
+            "charIdx": 18,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "o",
+            "charIdx": 19,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "o",
+            "charIdx": 20,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "d",
+            "charIdx": 21,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          }
+        ],
+        "explanations": [
+          "char 'a' at position 0",
+          "char 'm' at position 1",
+          "char 'a' at position 2",
+          "char 'z' at position 3",
+          "merged 'in' + 'g'",
+          "word boundary",
+          "char 'w' at position 0",
+          "merged 'o' + 'n'",
+          "char 'd' at position 3",
+          "merged 'e' + 'r'",
+          "char 'f' at position 6",
+          "merged 'u' + 'l'",
+          "word boundary",
+          "char 'g' at position 0",
+          "char 'o' at position 1",
+          "char 'o' at position 2",
+          "char 'd' at position 3",
+          "word boundary"
+        ],
+        "saliencies": [
+          {
+            "token": "a",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "m",
+            "token_idx": 1,
+            "saliency_score": 0.8200000000000001,
+            "category": "positive",
+            "importance": 0.8200000000000001
+          },
+          {
+            "token": "a",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "z",
+            "token_idx": 3,
+            "saliency_score": 0.8200000000000001,
+            "category": "positive",
+            "importance": 0.8200000000000001
+          },
+          {
+            "token": "ing",
+            "token_idx": 4,
+            "saliency_score": 0.8600000000000001,
+            "category": "positive",
+            "importance": 0.8600000000000001
+          },
+          {
+            "token": "</w>",
+            "token_idx": 5,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "w",
+            "token_idx": 6,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "on",
+            "token_idx": 7,
+            "saliency_score": 0.04000000000000001,
+            "category": "negative",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "d",
+            "token_idx": 8,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "er",
+            "token_idx": 9,
+            "saliency_score": 0.04000000000000001,
+            "category": "negative",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "f",
+            "token_idx": 10,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "ul",
+            "token_idx": 11,
+            "saliency_score": 0.04000000000000001,
+            "category": "negative",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "</w>",
+            "token_idx": 12,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "g",
+            "token_idx": 13,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 14,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 15,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "d",
+            "token_idx": 16,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 17,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          }
+        ]
+      }
+    }
+  },
+  {
+    "text": "terrible horrible bad",
+    "alignments": {
+      "character-level": {
+        "tokens": [
+          "t",
+          "e",
+          "r",
+          "r",
+          "i",
+          "b",
+          "l",
+          "e",
+          "</s>",
+          "h",
+          "o",
+          "r",
+          "r",
+          "i",
+          "b",
+          "l",
+          "e",
+          "</s>",
+          "b",
+          "a",
+          "d"
+        ],
+        "alignments": [
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "t",
+            "tokenIdx": 0
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "e",
+            "tokenIdx": 1
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "r",
+            "tokenIdx": 2
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "r",
+            "tokenIdx": 3
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "i",
+            "tokenIdx": 4
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "b",
+            "tokenIdx": 5
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "l",
+            "tokenIdx": 6
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "e",
+            "tokenIdx": 7
+          },
+          {
+            "char": " ",
+            "charIdx": 8,
+            "token": "</s>",
+            "tokenIdx": 8
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "h",
+            "tokenIdx": 9
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "o",
+            "tokenIdx": 10
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "r",
+            "tokenIdx": 11
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "r",
+            "tokenIdx": 12
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "i",
+            "tokenIdx": 13
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "b",
+            "tokenIdx": 14
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "l",
+            "tokenIdx": 15
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "e",
+            "tokenIdx": 16
+          },
+          {
+            "char": " ",
+            "charIdx": 17,
+            "token": "</s>",
+            "tokenIdx": 17
+          },
+          {
+            "char": "b",
+            "charIdx": 18,
+            "token": "b",
+            "tokenIdx": 18
+          },
+          {
+            "char": "a",
+            "charIdx": 19,
+            "token": "a",
+            "tokenIdx": 19
+          },
+          {
+            "char": "d",
+            "charIdx": 20,
+            "token": "d",
+            "tokenIdx": 20
+          }
+        ],
+        "saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "e",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "i",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "b",
+            "token_idx": 5,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 6,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 7,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 8,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "h",
+            "token_idx": 9,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 10,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 11,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 12,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "i",
+            "token_idx": 13,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "b",
+            "token_idx": 14,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 15,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 16,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 17,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "b",
+            "token_idx": 18,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "a",
+            "token_idx": 19,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "d",
+            "token_idx": 20,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          }
+        ]
+      },
+      "word-level": {
+        "tokens": [
+          "terrible",
+          "horrible",
+          "bad"
+        ],
+        "alignments": [
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "terrible",
+            "tokenIdx": 0
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "horrible",
+            "tokenIdx": 1
+          },
+          {
+            "char": "b",
+            "charIdx": 18,
+            "token": "bad",
+            "tokenIdx": 2
+          },
+          {
+            "char": "a",
+            "charIdx": 19,
+            "token": "bad",
+            "tokenIdx": 2
+          },
+          {
+            "char": "d",
+            "charIdx": 20,
+            "token": "bad",
+            "tokenIdx": 2
+          }
+        ],
+        "saliencies": [
+          {
+            "token": "terrible",
+            "token_idx": 0,
+            "saliency_score": -0.54,
+            "category": "negative",
+            "importance": 0.54
+          },
+          {
+            "token": "horrible",
+            "token_idx": 1,
+            "saliency_score": -0.64,
+            "category": "negative",
+            "importance": 0.64
+          },
+          {
+            "token": "bad",
+            "token_idx": 2,
+            "saliency_score": -0.64,
+            "category": "negative",
+            "importance": 0.64
+          }
+        ]
+      },
+      "bpe": {
+        "tokens": [
+          "t",
+          "er",
+          "r",
+          "i",
+          "b",
+          "l",
+          "e",
+          "</w>",
+          "h",
+          "or",
+          "r",
+          "i",
+          "b",
+          "l",
+          "e",
+          "</w>",
+          "b",
+          "a",
+          "d",
+          "</w>"
+        ],
+        "alignments": [
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "er",
+            "tokenIdx": 1,
+            "explanation": "merged 'e' + 'r'"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "r",
+            "tokenIdx": 2,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "i",
+            "tokenIdx": 3,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "b",
+            "tokenIdx": 4,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "l",
+            "tokenIdx": 5,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "e",
+            "tokenIdx": 6,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "e",
+            "charIdx": 1,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "r",
+            "charIdx": 2,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "r",
+            "charIdx": 3,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "i",
+            "charIdx": 4,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "b",
+            "charIdx": 5,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "l",
+            "charIdx": 6,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "e",
+            "charIdx": 7,
+            "token": "</w>",
+            "tokenIdx": 7,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "h",
+            "tokenIdx": 8,
+            "explanation": "char 'h' at position 0"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "or",
+            "tokenIdx": 9,
+            "explanation": "merged 'o' + 'r'"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "r",
+            "tokenIdx": 10,
+            "explanation": "char 'r' at position 3"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "i",
+            "tokenIdx": 11,
+            "explanation": "char 'i' at position 4"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "b",
+            "tokenIdx": 12,
+            "explanation": "char 'b' at position 5"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "l",
+            "tokenIdx": 13,
+            "explanation": "char 'l' at position 6"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "e",
+            "tokenIdx": 14,
+            "explanation": "char 'e' at position 7"
+          },
+          {
+            "char": "h",
+            "charIdx": 9,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "o",
+            "charIdx": 10,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "r",
+            "charIdx": 12,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "i",
+            "charIdx": 13,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "b",
+            "charIdx": 14,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "l",
+            "charIdx": 15,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "e",
+            "charIdx": 16,
+            "token": "</w>",
+            "tokenIdx": 15,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "b",
+            "charIdx": 18,
+            "token": "b",
+            "tokenIdx": 16,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "a",
+            "charIdx": 19,
+            "token": "b",
+            "tokenIdx": 16,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "d",
+            "charIdx": 20,
+            "token": "b",
+            "tokenIdx": 16,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "b",
+            "charIdx": 18,
+            "token": "a",
+            "tokenIdx": 17,
+            "explanation": "char 'a' at position 1"
+          },
+          {
+            "char": "a",
+            "charIdx": 19,
+            "token": "a",
+            "tokenIdx": 17,
+            "explanation": "char 'a' at position 1"
+          },
+          {
+            "char": "d",
+            "charIdx": 20,
+            "token": "a",
+            "tokenIdx": 17,
+            "explanation": "char 'a' at position 1"
+          },
+          {
+            "char": "b",
+            "charIdx": 18,
+            "token": "d",
+            "tokenIdx": 18,
+            "explanation": "char 'd' at position 2"
+          },
+          {
+            "char": "a",
+            "charIdx": 19,
+            "token": "d",
+            "tokenIdx": 18,
+            "explanation": "char 'd' at position 2"
+          },
+          {
+            "char": "d",
+            "charIdx": 20,
+            "token": "d",
+            "tokenIdx": 18,
+            "explanation": "char 'd' at position 2"
+          },
+          {
+            "char": "b",
+            "charIdx": 18,
+            "token": "</w>",
+            "tokenIdx": 19,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "a",
+            "charIdx": 19,
+            "token": "</w>",
+            "tokenIdx": 19,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "d",
+            "charIdx": 20,
+            "token": "</w>",
+            "tokenIdx": 19,
+            "explanation": "word boundary"
+          }
+        ],
+        "explanations": [
+          "char 't' at position 0",
+          "merged 'e' + 'r'",
+          "char 'r' at position 3",
+          "char 'i' at position 4",
+          "char 'b' at position 5",
+          "char 'l' at position 6",
+          "char 'e' at position 7",
+          "word boundary",
+          "char 'h' at position 0",
+          "merged 'o' + 'r'",
+          "char 'r' at position 3",
+          "char 'i' at position 4",
+          "char 'b' at position 5",
+          "char 'l' at position 6",
+          "char 'e' at position 7",
+          "word boundary",
+          "char 'b' at position 0",
+          "char 'a' at position 1",
+          "char 'd' at position 2",
+          "word boundary"
+        ],
+        "saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "er",
+            "token_idx": 1,
+            "saliency_score": 0.04000000000000001,
+            "category": "negative",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "r",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "i",
+            "token_idx": 3,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "b",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 5,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 6,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 7,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "h",
+            "token_idx": 8,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "or",
+            "token_idx": 9,
+            "saliency_score": -0.76,
+            "category": "negative",
+            "importance": 0.76
+          },
+          {
+            "token": "r",
+            "token_idx": 10,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "i",
+            "token_idx": 11,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "b",
+            "token_idx": 12,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "l",
+            "token_idx": 13,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 14,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 15,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "b",
+            "token_idx": 16,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "a",
+            "token_idx": 17,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "d",
+            "token_idx": 18,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 19,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          }
+        ]
+      }
+    }
+  },
+  {
+    "text": "The quick brown fox",
+    "alignments": {
+      "character-level": {
+        "tokens": [
+          "T",
+          "h",
+          "e",
+          "</s>",
+          "q",
+          "u",
+          "i",
+          "c",
+          "k",
+          "</s>",
+          "b",
+          "r",
+          "o",
+          "w",
+          "n",
+          "</s>",
+          "f",
+          "o",
+          "x"
+        ],
+        "alignments": [
+          {
+            "char": "T",
+            "charIdx": 0,
+            "token": "T",
+            "tokenIdx": 0
+          },
+          {
+            "char": "h",
+            "charIdx": 1,
+            "token": "h",
+            "tokenIdx": 1
+          },
+          {
+            "char": "e",
+            "charIdx": 2,
+            "token": "e",
+            "tokenIdx": 2
+          },
+          {
+            "char": " ",
+            "charIdx": 3,
+            "token": "</s>",
+            "tokenIdx": 3
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "q",
+            "tokenIdx": 4
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "u",
+            "tokenIdx": 5
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "i",
+            "tokenIdx": 6
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "c",
+            "tokenIdx": 7
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "k",
+            "tokenIdx": 8
+          },
+          {
+            "char": " ",
+            "charIdx": 9,
+            "token": "</s>",
+            "tokenIdx": 9
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "b",
+            "tokenIdx": 10
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "r",
+            "tokenIdx": 11
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "o",
+            "tokenIdx": 12
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "w",
+            "tokenIdx": 13
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "n",
+            "tokenIdx": 14
+          },
+          {
+            "char": " ",
+            "charIdx": 15,
+            "token": "</s>",
+            "tokenIdx": 15
+          },
+          {
+            "char": "f",
+            "charIdx": 16,
+            "token": "f",
+            "tokenIdx": 16
+          },
+          {
+            "char": "o",
+            "charIdx": 17,
+            "token": "o",
+            "tokenIdx": 17
+          },
+          {
+            "char": "x",
+            "charIdx": 18,
+            "token": "x",
+            "tokenIdx": 18
+          }
+        ],
+        "saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "q",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "neutral",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "u",
+            "token_idx": 5,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "i",
+            "token_idx": 6,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "c",
+            "token_idx": 7,
+            "saliency_score": 0.8200000000000001,
+            "category": "positive",
+            "importance": 0.8200000000000001
+          },
+          {
+            "token": "k",
+            "token_idx": 8,
+            "saliency_score": 0.020000000000000004,
+            "category": "neutral",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 9,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "b",
+            "token_idx": 10,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "r",
+            "token_idx": 11,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 12,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "w",
+            "token_idx": 13,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "n",
+            "token_idx": 14,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</s>",
+            "token_idx": 15,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "f",
+            "token_idx": 16,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 17,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "x",
+            "token_idx": 18,
+            "saliency_score": 0.92,
+            "category": "positive",
+            "importance": 0.92
+          }
+        ]
+      },
+      "word-level": {
+        "tokens": [
+          "the",
+          "quick",
+          "brown",
+          "fox"
+        ],
+        "alignments": [
+          {
+            "char": "T",
+            "charIdx": 0,
+            "token": "the",
+            "tokenIdx": 0
+          },
+          {
+            "char": "h",
+            "charIdx": 1,
+            "token": "the",
+            "tokenIdx": 0
+          },
+          {
+            "char": "e",
+            "charIdx": 2,
+            "token": "the",
+            "tokenIdx": 0
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "quick",
+            "tokenIdx": 1
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "quick",
+            "tokenIdx": 1
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "quick",
+            "tokenIdx": 1
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "quick",
+            "tokenIdx": 1
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "quick",
+            "tokenIdx": 1
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "brown",
+            "tokenIdx": 2
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "brown",
+            "tokenIdx": 2
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "brown",
+            "tokenIdx": 2
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "brown",
+            "tokenIdx": 2
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "brown",
+            "tokenIdx": 2
+          },
+          {
+            "char": "f",
+            "charIdx": 16,
+            "token": "fox",
+            "tokenIdx": 3
+          },
+          {
+            "char": "o",
+            "charIdx": 17,
+            "token": "fox",
+            "tokenIdx": 3
+          },
+          {
+            "char": "x",
+            "charIdx": 18,
+            "token": "fox",
+            "tokenIdx": 3
+          }
+        ],
+        "saliencies": [
+          {
+            "token": "the",
+            "token_idx": 0,
+            "saliency_score": 0.16,
+            "category": "neutral",
+            "importance": 0.16
+          },
+          {
+            "token": "quick",
+            "token_idx": 1,
+            "saliency_score": 0.1,
+            "category": "neutral",
+            "importance": 0.1
+          },
+          {
+            "token": "brown",
+            "token_idx": 2,
+            "saliency_score": 0.1,
+            "category": "neutral",
+            "importance": 0.1
+          },
+          {
+            "token": "fox",
+            "token_idx": 3,
+            "saliency_score": 0.16,
+            "category": "neutral",
+            "importance": 0.16
+          }
+        ]
+      },
+      "bpe": {
+        "tokens": [
+          "t",
+          "h",
+          "e",
+          "</w>",
+          "q",
+          "u",
+          "ic",
+          "k",
+          "</w>",
+          "b",
+          "ro",
+          "w",
+          "n",
+          "</w>",
+          "f",
+          "o",
+          "x",
+          "</w>"
+        ],
+        "alignments": [
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "h",
+            "charIdx": 1,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "e",
+            "charIdx": 2,
+            "token": "t",
+            "tokenIdx": 0,
+            "explanation": "char 't' at position 0"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "h",
+            "tokenIdx": 1,
+            "explanation": "char 'h' at position 1"
+          },
+          {
+            "char": "h",
+            "charIdx": 1,
+            "token": "h",
+            "tokenIdx": 1,
+            "explanation": "char 'h' at position 1"
+          },
+          {
+            "char": "e",
+            "charIdx": 2,
+            "token": "h",
+            "tokenIdx": 1,
+            "explanation": "char 'h' at position 1"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "e",
+            "tokenIdx": 2,
+            "explanation": "char 'e' at position 2"
+          },
+          {
+            "char": "h",
+            "charIdx": 1,
+            "token": "e",
+            "tokenIdx": 2,
+            "explanation": "char 'e' at position 2"
+          },
+          {
+            "char": "e",
+            "charIdx": 2,
+            "token": "e",
+            "tokenIdx": 2,
+            "explanation": "char 'e' at position 2"
+          },
+          {
+            "char": "t",
+            "charIdx": 0,
+            "token": "</w>",
+            "tokenIdx": 3,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "h",
+            "charIdx": 1,
+            "token": "</w>",
+            "tokenIdx": 3,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "e",
+            "charIdx": 2,
+            "token": "</w>",
+            "tokenIdx": 3,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "q",
+            "tokenIdx": 4,
+            "explanation": "char 'q' at position 0"
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "q",
+            "tokenIdx": 4,
+            "explanation": "char 'q' at position 0"
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "q",
+            "tokenIdx": 4,
+            "explanation": "char 'q' at position 0"
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "q",
+            "tokenIdx": 4,
+            "explanation": "char 'q' at position 0"
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "q",
+            "tokenIdx": 4,
+            "explanation": "char 'q' at position 0"
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "u",
+            "tokenIdx": 5,
+            "explanation": "char 'u' at position 1"
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "u",
+            "tokenIdx": 5,
+            "explanation": "char 'u' at position 1"
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "u",
+            "tokenIdx": 5,
+            "explanation": "char 'u' at position 1"
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "u",
+            "tokenIdx": 5,
+            "explanation": "char 'u' at position 1"
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "u",
+            "tokenIdx": 5,
+            "explanation": "char 'u' at position 1"
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "ic",
+            "tokenIdx": 6,
+            "explanation": "merged 'i' + 'c'"
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "ic",
+            "tokenIdx": 6,
+            "explanation": "merged 'i' + 'c'"
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "ic",
+            "tokenIdx": 6,
+            "explanation": "merged 'i' + 'c'"
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "ic",
+            "tokenIdx": 6,
+            "explanation": "merged 'i' + 'c'"
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "ic",
+            "tokenIdx": 6,
+            "explanation": "merged 'i' + 'c'"
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "k",
+            "tokenIdx": 7,
+            "explanation": "char 'k' at position 4"
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "k",
+            "tokenIdx": 7,
+            "explanation": "char 'k' at position 4"
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "k",
+            "tokenIdx": 7,
+            "explanation": "char 'k' at position 4"
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "k",
+            "tokenIdx": 7,
+            "explanation": "char 'k' at position 4"
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "k",
+            "tokenIdx": 7,
+            "explanation": "char 'k' at position 4"
+          },
+          {
+            "char": "q",
+            "charIdx": 4,
+            "token": "</w>",
+            "tokenIdx": 8,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "u",
+            "charIdx": 5,
+            "token": "</w>",
+            "tokenIdx": 8,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "i",
+            "charIdx": 6,
+            "token": "</w>",
+            "tokenIdx": 8,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "c",
+            "charIdx": 7,
+            "token": "</w>",
+            "tokenIdx": 8,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "k",
+            "charIdx": 8,
+            "token": "</w>",
+            "tokenIdx": 8,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "b",
+            "tokenIdx": 9,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "b",
+            "tokenIdx": 9,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "b",
+            "tokenIdx": 9,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "b",
+            "tokenIdx": 9,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "b",
+            "tokenIdx": 9,
+            "explanation": "char 'b' at position 0"
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "ro",
+            "tokenIdx": 10,
+            "explanation": "merged 'r' + 'o'"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "ro",
+            "tokenIdx": 10,
+            "explanation": "merged 'r' + 'o'"
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "ro",
+            "tokenIdx": 10,
+            "explanation": "merged 'r' + 'o'"
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "ro",
+            "tokenIdx": 10,
+            "explanation": "merged 'r' + 'o'"
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "ro",
+            "tokenIdx": 10,
+            "explanation": "merged 'r' + 'o'"
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "w",
+            "tokenIdx": 11,
+            "explanation": "char 'w' at position 3"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "w",
+            "tokenIdx": 11,
+            "explanation": "char 'w' at position 3"
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "w",
+            "tokenIdx": 11,
+            "explanation": "char 'w' at position 3"
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "w",
+            "tokenIdx": 11,
+            "explanation": "char 'w' at position 3"
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "w",
+            "tokenIdx": 11,
+            "explanation": "char 'w' at position 3"
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "n",
+            "tokenIdx": 12,
+            "explanation": "char 'n' at position 4"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "n",
+            "tokenIdx": 12,
+            "explanation": "char 'n' at position 4"
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "n",
+            "tokenIdx": 12,
+            "explanation": "char 'n' at position 4"
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "n",
+            "tokenIdx": 12,
+            "explanation": "char 'n' at position 4"
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "n",
+            "tokenIdx": 12,
+            "explanation": "char 'n' at position 4"
+          },
+          {
+            "char": "b",
+            "charIdx": 10,
+            "token": "</w>",
+            "tokenIdx": 13,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "r",
+            "charIdx": 11,
+            "token": "</w>",
+            "tokenIdx": 13,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "o",
+            "charIdx": 12,
+            "token": "</w>",
+            "tokenIdx": 13,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "w",
+            "charIdx": 13,
+            "token": "</w>",
+            "tokenIdx": 13,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "n",
+            "charIdx": 14,
+            "token": "</w>",
+            "tokenIdx": 13,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "f",
+            "charIdx": 16,
+            "token": "f",
+            "tokenIdx": 14,
+            "explanation": "char 'f' at position 0"
+          },
+          {
+            "char": "o",
+            "charIdx": 17,
+            "token": "f",
+            "tokenIdx": 14,
+            "explanation": "char 'f' at position 0"
+          },
+          {
+            "char": "x",
+            "charIdx": 18,
+            "token": "f",
+            "tokenIdx": 14,
+            "explanation": "char 'f' at position 0"
+          },
+          {
+            "char": "f",
+            "charIdx": 16,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "o",
+            "charIdx": 17,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "x",
+            "charIdx": 18,
+            "token": "o",
+            "tokenIdx": 15,
+            "explanation": "char 'o' at position 1"
+          },
+          {
+            "char": "f",
+            "charIdx": 16,
+            "token": "x",
+            "tokenIdx": 16,
+            "explanation": "char 'x' at position 2"
+          },
+          {
+            "char": "o",
+            "charIdx": 17,
+            "token": "x",
+            "tokenIdx": 16,
+            "explanation": "char 'x' at position 2"
+          },
+          {
+            "char": "x",
+            "charIdx": 18,
+            "token": "x",
+            "tokenIdx": 16,
+            "explanation": "char 'x' at position 2"
+          },
+          {
+            "char": "f",
+            "charIdx": 16,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "o",
+            "charIdx": 17,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          },
+          {
+            "char": "x",
+            "charIdx": 18,
+            "token": "</w>",
+            "tokenIdx": 17,
+            "explanation": "word boundary"
+          }
+        ],
+        "explanations": [
+          "char 't' at position 0",
+          "char 'h' at position 1",
+          "char 'e' at position 2",
+          "word boundary",
+          "char 'q' at position 0",
+          "char 'u' at position 1",
+          "merged 'i' + 'c'",
+          "char 'k' at position 4",
+          "word boundary",
+          "char 'b' at position 0",
+          "merged 'r' + 'o'",
+          "char 'w' at position 3",
+          "char 'n' at position 4",
+          "word boundary",
+          "char 'f' at position 0",
+          "char 'o' at position 1",
+          "char 'x' at position 2",
+          "word boundary"
+        ],
+        "saliencies": [
+          {
+            "token": "t",
+            "token_idx": 0,
+            "saliency_score": 0.12000000000000001,
+            "category": "negative",
+            "importance": 0.12000000000000001
+          },
+          {
+            "token": "h",
+            "token_idx": 1,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "e",
+            "token_idx": 2,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 3,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "q",
+            "token_idx": 4,
+            "saliency_score": 0.020000000000000004,
+            "category": "neutral",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "u",
+            "token_idx": 5,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "ic",
+            "token_idx": 6,
+            "saliency_score": 0.04000000000000001,
+            "category": "neutral",
+            "importance": 0.04000000000000001
+          },
+          {
+            "token": "k",
+            "token_idx": 7,
+            "saliency_score": 0.020000000000000004,
+            "category": "neutral",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 8,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "b",
+            "token_idx": 9,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "ro",
+            "token_idx": 10,
+            "saliency_score": -0.76,
+            "category": "negative",
+            "importance": 0.76
+          },
+          {
+            "token": "w",
+            "token_idx": 11,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "n",
+            "token_idx": 12,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "</w>",
+            "token_idx": 13,
+            "saliency_score": 0.08000000000000002,
+            "category": "neutral",
+            "importance": 0.08000000000000002
+          },
+          {
+            "token": "f",
+            "token_idx": 14,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "o",
+            "token_idx": 15,
+            "saliency_score": 0.020000000000000004,
+            "category": "negative",
+            "importance": 0.020000000000000004
+          },
+          {
+            "token": "x",
+            "token_idx": 16,
+            "saliency_score": 0.8200000000000001,
+            "category": "positive",
+            "importance": 0.8200000000000001
+          },
+          {
+            "token": "</w>",
+            "token_idx": 17,
+            "saliency_score": 0.18000000000000002,
+            "category": "neutral",
+            "importance": 0.18000000000000002
+          }
+        ]
+      }
+    }
+  }
+]

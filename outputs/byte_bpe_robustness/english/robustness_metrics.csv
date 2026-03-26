@@ -1,0 +1,4 @@
+lang,vocab_size,avg_token_drift,avg_token_length_delta,max_token_length_delta,vocabulary_inflation,robust_tokens_pct
+english,500,0.0822,1.72,20.00,6,91.78
+english,1000,0.0867,1.45,50.00,7,91.33
+english,2000,0.0889,1.44,0.00,10,91.11

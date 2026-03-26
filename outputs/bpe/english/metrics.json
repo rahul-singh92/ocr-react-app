@@ -1,0 +1,58 @@
+[
+  {
+    "vocab_size": 500,
+    "target_vocab_size": 500,
+    "train_words": 4500,
+    "test_words": 500,
+    "avg_tokens_per_word_train": 4.631777777777778,
+    "avg_tokens_per_word_test": 4.708,
+    "oov_rate_train": 0,
+    "oov_rate_test": 0,
+    "compression_ratio": 0.010851636426773158,
+    "train_time_ms": 4804.691499948502,
+    "tokenization_time_ms": 208.72154200077057,
+    "memory_bytes_est": 8208
+  },
+  {
+    "vocab_size": 1000,
+    "target_vocab_size": 1000,
+    "train_words": 4500,
+    "test_words": 500,
+    "avg_tokens_per_word_train": 4.043555555555556,
+    "avg_tokens_per_word_test": 4.262,
+    "oov_rate_train": 0,
+    "oov_rate_test": 0,
+    "compression_ratio": 0.021703272853546316,
+    "train_time_ms": 4804.691499948502,
+    "tokenization_time_ms": 434.3529579639435,
+    "memory_bytes_est": 18672
+  },
+  {
+    "vocab_size": 2000,
+    "target_vocab_size": 2000,
+    "train_words": 4500,
+    "test_words": 500,
+    "avg_tokens_per_word_train": 3.4895555555555555,
+    "avg_tokens_per_word_test": 3.91,
+    "oov_rate_train": 0,
+    "oov_rate_test": 0,
+    "compression_ratio": 0.04340654570709263,
+    "train_time_ms": 4804.691499948502,
+    "tokenization_time_ms": 892.7037498950958,
+    "memory_bytes_est": 42436
+  },
+  {
+    "vocab_size": 4000,
+    "target_vocab_size": 4000,
+    "train_words": 4500,
+    "test_words": 500,
+    "avg_tokens_per_word_train": 2.9204444444444446,
+    "avg_tokens_per_word_test": 3.74,
+    "oov_rate_train": 0,
+    "oov_rate_test": 0,
+    "compression_ratio": 0.08681309141418526,
+    "train_time_ms": 4804.691499948502,
+    "tokenization_time_ms": 1832.021499991417,
+    "memory_bytes_est": 112444
+  }
+]

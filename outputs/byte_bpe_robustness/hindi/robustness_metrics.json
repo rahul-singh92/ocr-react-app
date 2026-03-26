@@ -1,0 +1,390 @@
+[
+  {
+    "lang": "hindi",
+    "vocab_size": 500,
+    "test_words": 400,
+    "noise_type_results": {
+      "spelling": {
+        "avg_drift": 0.08,
+        "avg_length_delta": 0.27222222222222225,
+        "avg_perplexity_delta": 0.08,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": -0.4,
+            "perplexity_delta": 0.02,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.08,
+            "token_length_delta_pct": 1.85,
+            "perplexity_delta": 0.08,
+            "oov_count": 1,
+            "new_tokens": [
+              "¿"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.14,
+            "token_length_delta_pct": -0.6333333333333334,
+            "perplexity_delta": 0.14,
+            "oov_count": 0,
+            "new_tokens": []
+          }
+        }
+      },
+      "ocr": {
+        "avg_drift": 0.08666666666666667,
+        "avg_length_delta": 1.3666666666666665,
+        "avg_perplexity_delta": 0.08666666666666667,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.04,
+            "token_length_delta_pct": 0.4,
+            "perplexity_delta": 0.04,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.1,
+            "token_length_delta_pct": 2.8,
+            "perplexity_delta": 0.1,
+            "oov_count": 3,
+            "new_tokens": [
+              "à¥",
+              ""
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.12,
+            "token_length_delta_pct": 0.9,
+            "perplexity_delta": 0.12,
+            "oov_count": 1,
+            "new_tokens": [
+              "±"
+            ]
+          }
+        }
+      },
+      "transliteration": {
+        "avg_drift": 0.03333333333333333,
+        "avg_length_delta": 0.22222222222222218,
+        "avg_perplexity_delta": 0.03333333333333333,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 0.6666666666666665,
+            "perplexity_delta": 0.06,
+            "oov_count": 1,
+            "new_tokens": [
+              "v"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.04,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.04,
+            "oov_count": 2,
+            "new_tokens": [
+              "q",
+              "z"
+            ]
+          }
+        }
+      }
+    },
+    "avg_token_drift": 0.06666666666666667,
+    "avg_token_length_delta": 0.6203703703703703,
+    "avg_perplexity_delta": 0.06666666666666667,
+    "max_token_length_delta": 0,
+    "vocabulary_inflation": 7,
+    "robust_tokens_pct": 93.33333333333333
+  },
+  {
+    "lang": "hindi",
+    "vocab_size": 1000,
+    "test_words": 400,
+    "noise_type_results": {
+      "spelling": {
+        "avg_drift": 0.06,
+        "avg_length_delta": -0.45079365079365075,
+        "avg_perplexity_delta": 0.06,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.06,
+            "oov_count": 1,
+            "new_tokens": [
+              "à¤®à¥"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": -0.4,
+            "perplexity_delta": 0.06,
+            "oov_count": 2,
+            "new_tokens": [
+              "à¤à¥à¤",
+              "§"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": -0.9523809523809522,
+            "perplexity_delta": 0.06,
+            "oov_count": 0,
+            "new_tokens": []
+          }
+        }
+      },
+      "ocr": {
+        "avg_drift": 0.08,
+        "avg_length_delta": 1.4555555555555555,
+        "avg_perplexity_delta": 0.08,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 0.4,
+            "perplexity_delta": 0.02,
+            "oov_count": 1,
+            "new_tokens": [
+              "©"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.08,
+            "token_length_delta_pct": 0.3,
+            "perplexity_delta": 0.08,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.14,
+            "token_length_delta_pct": 3.666666666666666,
+            "perplexity_delta": 0.14,
+            "oov_count": 2,
+            "new_tokens": [
+              "©",
+              "à¤¾à¤£"
+            ]
+          }
+        }
+      },
+      "transliteration": {
+        "avg_drift": 0.08,
+        "avg_length_delta": 1.3222222222222222,
+        "avg_perplexity_delta": 0.08,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.02,
+            "token_length_delta_pct": 0.5,
+            "perplexity_delta": 0.02,
+            "oov_count": 1,
+            "new_tokens": [
+              "n"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.04,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0.04,
+            "oov_count": 1,
+            "new_tokens": [
+              "n"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.18,
+            "token_length_delta_pct": 3.4666666666666663,
+            "perplexity_delta": 0.18,
+            "oov_count": 9,
+            "new_tokens": [
+              "t",
+              "h",
+              "v",
+              "d",
+              "w",
+              "j",
+              "",
+              "k"
+            ]
+          }
+        }
+      }
+    },
+    "avg_token_drift": 0.07333333333333335,
+    "avg_token_length_delta": 0.7756613756613756,
+    "avg_perplexity_delta": 0.07333333333333335,
+    "max_token_length_delta": 20,
+    "vocabulary_inflation": 14,
+    "robust_tokens_pct": 92.66666666666666
+  },
+  {
+    "lang": "hindi",
+    "vocab_size": 2000,
+    "test_words": 400,
+    "noise_type_results": {
+      "spelling": {
+        "avg_drift": 0.11333333333333333,
+        "avg_length_delta": 1.1111111111111112,
+        "avg_perplexity_delta": 0.11333333333333333,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.12,
+            "token_length_delta_pct": -0.3666666666666666,
+            "perplexity_delta": 0.12,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.22,
+            "token_length_delta_pct": 3.7,
+            "perplexity_delta": 0.22,
+            "oov_count": 5,
+            "new_tokens": [
+              "à¤¿",
+              "à¤µà¤¾à¤",
+              "¿",
+              "",
+              "à¤¦à¥à¤µ"
+            ]
+          }
+        }
+      },
+      "ocr": {
+        "avg_drift": 0.15333333333333335,
+        "avg_length_delta": 3.766666666666666,
+        "avg_perplexity_delta": 0.15333333333333335,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0.06,
+            "token_length_delta_pct": 1.9999999999999998,
+            "perplexity_delta": 0.06,
+            "oov_count": 1,
+            "new_tokens": [
+              "´"
+            ]
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.22,
+            "token_length_delta_pct": 5.799999999999999,
+            "perplexity_delta": 0.22,
+            "oov_count": 8,
+            "new_tokens": [
+              "½",
+              "à¤«à¥",
+              "³",
+              "´",
+              "à¥",
+              ""
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.18,
+            "token_length_delta_pct": 3.5,
+            "perplexity_delta": 0.18,
+            "oov_count": 4,
+            "new_tokens": [
+              "à¤°à¤¤",
+              "à¤¥</w>",
+              "",
+              "±"
+            ]
+          }
+        }
+      },
+      "transliteration": {
+        "avg_drift": 0.08666666666666667,
+        "avg_length_delta": 1.738095238095238,
+        "avg_perplexity_delta": 0.08666666666666667,
+        "level_results": {
+          "0.05": {
+            "noise_level": 0.05,
+            "token_drift_rate": 0,
+            "token_length_delta_pct": 0,
+            "perplexity_delta": 0,
+            "oov_count": 0,
+            "new_tokens": []
+          },
+          "0.1": {
+            "noise_level": 0.1,
+            "token_drift_rate": 0.08,
+            "token_length_delta_pct": 1.0666666666666667,
+            "perplexity_delta": 0.08,
+            "oov_count": 6,
+            "new_tokens": [
+              "q",
+              "à¥à¤·",
+              "à¤¨à¤¿à¤",
+              "",
+              "s"
+            ]
+          },
+          "0.15": {
+            "noise_level": 0.15,
+            "token_drift_rate": 0.18,
+            "token_length_delta_pct": 4.147619047619047,
+            "perplexity_delta": 0.18,
+            "oov_count": 8,
+            "new_tokens": [
+              "±",
+              "d",
+              "h",
+              "s",
+              "«",
+              "n",
+              "à¥",
+              ""
+            ]
+          }
+        }
+      }
+    },
+    "avg_token_drift": 0.11777777777777777,
+    "avg_token_length_delta": 2.2052910052910053,
+    "avg_perplexity_delta": 0.11777777777777777,
+    "max_token_length_delta": 40,
+    "vocabulary_inflation": 25,
+    "robust_tokens_pct": 88.22222222222223
+  }
+]

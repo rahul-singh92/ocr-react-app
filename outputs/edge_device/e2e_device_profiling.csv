@@ -1,0 +1,5 @@
+device,token_count,total_e2e_us,tokenize_pct
+Desktop (CPU),10,49.83,56.4
+Mobile (Android),10,60.68,92.3
+IoT/Edge,10,112.14,96.4
+Embedded MCU,10,161.05,96.8

@@ -1,0 +1,15 @@
+TEXT: "guttus cudgeled काबिलेदाद रांझा"
+  Segments: 2 | Tokens: 18 | Fragmentation: 55.6%
+  Tokenization: g | ut | t | us |   | c | ud | g | el | ed</w> | का | बिलेदा | द |   | रा | ं | झ | ा</w>
+TEXT: "recounseling cudgeled मेरक ऐंपियरेज"
+  Segments: 2 | Tokens: 19 | Fragmentation: 26.3%
+  Tokenization: re | co | uns | el | ing |   | c | ud | g | el | ed</w> | मे | रक |   | ऐं | प | िय | रे | ज</w>
+TEXT: "terrenely काबिलेदाद तथ्यज्ञान मेरक"
+  Segments: 2 | Tokens: 14 | Fragmentation: 50.0%
+  Tokenization: ter | ren | ely</w> | का | बिलेदा | द |   | त | थ | ्यज्ञा | न |   | मे | रक</w>
+TEXT: "encrypting पाशवीकरण निंदस्तुति टहलाइयो"
+  Segments: 2 | Tokens: 19 | Fragmentation: 36.8%
+  Tokenization: enc | ry | p | ting</w> | पा | श | वी | कर | ण |   | नि | ंद | स् | तु | ति |   | ट | ह | लाइयो</w>
+TEXT: "merk अनुभूतींद्रिय पुण्यक राडारस्थल"
+  Segments: 2 | Tokens: 18 | Fragmentation: 27.8%
+  Tokenization: m | er | k</w> | अनु | भू | ती | ंद्र | िय |   | पु | ण्य | क |   | रा | ड | ार | स्थ | ल</w>

@@ -1,0 +1,4 @@
+structure,avg_latency_us,p95_latency_us,p99_latency_us,throughput_kops,memory_mb
+HashMap,0.16,0.25,0.79,633501.80,0.02
+Trie,0.19,0.29,0.42,542864.60,0.01
+BinarySearch,1.18,1.33,4.42,86194.33,0.00

@@ -1,0 +1,149 @@
+[
+  {
+    "vocab_size": 500,
+    "timestamp": "2026-03-26T16:38:53.780Z",
+    "groups": {
+      "english": {
+        "group": "english",
+        "label": "english (Latin)",
+        "script": "Latin",
+        "sample_size": 500,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "4.98",
+        "token_length_std": "1.37",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      },
+      "hindi": {
+        "group": "hindi",
+        "label": "hindi (Devanagari)",
+        "script": "Devanagari",
+        "sample_size": 500,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "5.20",
+        "token_length_std": "1.56",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      },
+      "codemixed": {
+        "group": "codemixed",
+        "label": "Code-Mixed (English-Hindi)",
+        "script": "Mixed",
+        "sample_size": 5,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "14.80",
+        "token_length_std": "6.01",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      }
+    },
+    "disparate_impact_ratio": 0,
+    "max_oov_disparity": 0,
+    "max_token_disparity": 14.8,
+    "performance_gap_pct": "0.00"
+  },
+  {
+    "vocab_size": 1000,
+    "timestamp": "2026-03-26T16:38:54.003Z",
+    "groups": {
+      "english": {
+        "group": "english",
+        "label": "english (Latin)",
+        "script": "Latin",
+        "sample_size": 500,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "4.27",
+        "token_length_std": "1.20",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      },
+      "hindi": {
+        "group": "hindi",
+        "label": "hindi (Devanagari)",
+        "script": "Devanagari",
+        "sample_size": 500,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "4.19",
+        "token_length_std": "1.27",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      },
+      "codemixed": {
+        "group": "codemixed",
+        "label": "Code-Mixed (English-Hindi)",
+        "script": "Mixed",
+        "sample_size": 5,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "13.40",
+        "token_length_std": "5.92",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      }
+    },
+    "disparate_impact_ratio": 0,
+    "max_oov_disparity": 0,
+    "max_token_disparity": 13.4,
+    "performance_gap_pct": "0.00"
+  },
+  {
+    "vocab_size": 2000,
+    "timestamp": "2026-03-26T16:38:54.438Z",
+    "groups": {
+      "english": {
+        "group": "english",
+        "label": "english (Latin)",
+        "script": "Latin",
+        "sample_size": 500,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "4.27",
+        "token_length_std": "1.20",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      },
+      "hindi": {
+        "group": "hindi",
+        "label": "hindi (Devanagari)",
+        "script": "Devanagari",
+        "sample_size": 500,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "4.19",
+        "token_length_std": "1.27",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      },
+      "codemixed": {
+        "group": "codemixed",
+        "label": "Code-Mixed (English-Hindi)",
+        "script": "Mixed",
+        "sample_size": 5,
+        "oov_rate": "0.0000",
+        "avg_tokens_per_word": "13.40",
+        "token_length_std": "5.92",
+        "segmentation_consistency_pct": "100.0",
+        "sentiment_classifier_accuracy": "0.0000",
+        "toxicity_classifier_accuracy": "0.0000",
+        "combined_model_accuracy": "0.0000"
+      }
+    },
+    "disparate_impact_ratio": 0,
+    "max_oov_disparity": 0,
+    "max_token_disparity": 13.4,
+    "performance_gap_pct": "0.00"
+  }
+]
